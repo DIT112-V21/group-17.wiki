@@ -3,63 +3,75 @@
 ## Epic feature 1: Car Movement
 ### User story #1.1: Car directions
 As a mail man I want to control the car manually to  move forward, backward, left and right so that I deliver the mail.
-
 **Acceptance criteria:**
 * The car moved in a different direction.
+
 ## Epic feature 2: DeliRover App (Mailman version)
 ### User story #2.1: Start manually
 As a mailman, I want to have a start button for manual control so that I can start the car.
-
 **Acceptance criteria:**
-* The app should have a visible start button on the screen called ”Take control”.
-* The start button should send the user to another screen with direction buttons once the user clicks on it.
+* The app should have a visible start button on the screen called ”Car control”.
+* The start button once been clicked by user the car should start moving.
+
 ### User story #2.2: Stop manually
 As a mailman, I want to have a stop button for manual control so that I can stop the car.
-
 **Acceptance criteria:**
 * The app should have a visible stop button on the bottom of the screen.
 * The stop button should be disabled once the user clicks on it.
+
 ### User story #2.3: Camera
 As a mailman, I want to have a camera view on my app screen so I can see where the car goes.
-
 **Acceptance criteria:**
-* The view should be on the top part of the screen.
+* The view should be on the top part of the "Car control" screen.
 * Direction buttons should be visible underneath the camera view.
+
 ### User story #2.4: Pick up confirmation notification:
 As a mailman I want to receive the confirmation of the mail pick-up from the receiver so that I deliver mail to the next receiver.
 **Acceptance criteria:**
-* The app should show a button to confirm pick up.
+* A notification should pop up when the recipient confirms that the mail has been received.
+
 ## Epic feature 3: DeliRover App (Receiver version)
 ### User story #3.1: Expect delivery
-As a receiver I want to be notified when I have mail so that I expect it
-
+As a receiver I want to be notified when I have mail so that I expect it.
 **Acceptance criteria:**
-* The receiver should receive a notification via the app to expect a delivery
-* The mailman should define delivery destinations
+* The receiver should receive a notification via the app to expect a delivery.
+* The mailman should define delivery destinations.
+
 ### User story #3.2: Pick-up notification:
 As a receiver I want to be notified of the arrival of the mail so that I can pick it up.
-
 **Acceptance criteria:**
 * A notification should pop up when the car arrives at the destination with an option to confirm the pick up.
 * The confirmation button or link should notify the mailman that the receiver has picked up his/her delivery.
+
 ### User story #3.3: Delivery confirmation:
 As a receiver I want to be able to confirm the mail pick-up so that the mailman knows it.
-
 **Acceptance criteria:**
 * The app should show a button to confirm pick up.
+
 ## Epic feature 4: DeliRover App connectivity
 ### User story #4.1: MQTT connection:
 As a mailman, I want to connect the app to the car in order to monitor it.
-
 **Acceptance criteria:**
 **The app should be linked to the car using MQTT connection**
-## Epic feature 5: Native Android app
-### User story #5.1: Login authorisation
-As a mailman, I want to be able to log in to the app so that I can have access to the app features to monitor the car.
 
+## Epic feature 5: Native Android app
+### User story #5.1: Login authorization
+As a user (Mailman and Receiver), I want to be able to log in to the right part of app so that I can have access to the app features that suits me.
 **Acceptance criteria:**
-* The mailman should enter credentials
+*The app should provide two different login buttons one for Mailman and the other for Receiver.
+* The user should enter credentials
 * If the credentials are wrong a red message should appear and a link to sign up should appear too.
+
+### User story #5.2: UI android app
+As a user (Mailman and Receiver), I want a good interface so I can use the app easily without getting confused or frustrated.
+**Acceptance criteria:**
+*The UI looks clear and simple to use with understandable code.
+*The app should shows all buttons, fields and links that the user need it to access his/her goal.
+
+### User story #5.3: Logout
+As a user (Mailman and Receiver), I want to be able to logout from the app so that to maintain the privacy.
+**Acceptance criteria:**
+*The app should shows the logout button in both screens (Receiver and Mailman).
 
 
 
