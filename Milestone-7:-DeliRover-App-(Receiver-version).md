@@ -2,24 +2,24 @@ This milestone should allow the receiver to login to the app and get notificatio
 
 **Functional Requirements**
 
-1. The app shall allow the receiver to notify when there is a new mail.  
-2. The app shall allow the receiver to see the mailman's message
-3. The app shall allow the receiver to send a message if he's available to receive a message or not. 
-4. The app shall allow the reciver to read the mailman messge 
-5. The app shall allow the receiver to send a confirm message after he picked up the mail.
+ 
+2. The app shall allow the receiver to view messages sent by the mailman
+3. The app shall allow the receiver to inform the mailman of his availability or not to receive a delivery 
+5. The app shall allow the receiver to send a confirm that he/she picked up the mail.
 6. The app shall allow the receiver to log out whenever he want.
 
 **Non-Functional Requirements**
 
-1. The app should contain clear and distinct buttons.(Avaliable , not Avalibele)
-2. The app should be easy to use by any receiver.
+1. The app should contain clear and distinct buttons.(Available , not Available)
 3. The app shall provide information in English.
 
 **Assumptions**
 
-The receiver has an account
+The receiver has  already an account
 
 **Scenario**
-1. The receiver introduce his cerdential.
+1. The receiver introduce his credentials.
 2. Login as receiver.
-3. The Recervier Home display the features:Messages,Logout.
+3. The Recervier Home display the features:
+> * Messages
+> * Logout.
