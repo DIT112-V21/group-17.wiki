@@ -14,3 +14,12 @@ This milestone should allow the receiver to login to the app and get notificatio
 1. The app should contain clear and distinct buttons.(Avaliable , not Avalibele)
 2. The app should be easy to use by any receiver.
 3. The app shall provide information in English.
+
+**Assumptions**
+
+The receiver has an account
+
+**Scenario**
+1. The receiver introduce his cerdential.
+2. Login as receiver.
+3. The Recervier Home display the features:Messages,Logout.
