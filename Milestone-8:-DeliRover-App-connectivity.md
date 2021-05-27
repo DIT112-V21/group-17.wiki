@@ -1,11 +1,28 @@
-This milestone is destinated to connect the car to the android app in order to control the car from the app. or receive data from the car.
-The android app shall be connected to the smart-car.
+For this milestone the car should be connected to the android app in order to control the car through the app. 
+## Functional Requirements
+1. The android app shall be connected to the smart-car.
+1. The connection that been implemented and established should allow data transfer between the car and the android app
+1. The mailman should be informed when the connection is established
+1. The app should inform the mailman when the connection is lost
+1. The android app shall receive data from the smart car.
+1. The smart car shall respond to the commands/data it receives via the MQTT connection.
+1. The app should provide access to command the car to move or to stop
+1. The app should provide access to the camera sensor
+## Non-Functional Requirements:
+1. The time it takes to connect the smart car with the android app shall not exceed 50 seconds.
+1. The button to control the car should be in the corresponding position order
+1. The camera view should be above the buttons
 
-The connection that been activated should allow data to be transferred between the car and the android app
+## Assumptions
+1. The MQTT connection between the car and the app is already implmented in both
 
-The android app shall receive data from the smart car.
+## Scenario
 
-- The android app shall send and receive data to the smart car.
-- The smart car shall respond to the commands/data it receives via the internet connection.
-Non-Functional Requirements:
-- The time it takes to connect the smart car with the android app shall not exceed 50 seconds.
+1. the mailman accesses manual cotrol feature
+1. The app connects to the car throgh MQTT broker
+1. The mailman moves the car using direction buttons
+1. the mailman stops the car
+1. The mailman exits the control screen
+1. The MQTT connetion is lost
+
+
