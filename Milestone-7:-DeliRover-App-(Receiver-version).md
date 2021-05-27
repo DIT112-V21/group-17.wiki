@@ -20,6 +20,6 @@ The receiver has  already an account
 **Scenario**
 1. The receiver introduce his credentials.
 2. Login as receiver.
-3. The Recervier Home display the features:
+3. The Recervier Home displays the features:
 > * Messages
 > * Logout.
