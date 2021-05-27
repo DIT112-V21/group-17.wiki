@@ -1,23 +1,41 @@
-This version should allow the mail man to log into the app and to access the features to monitor the car either manually or automatically.
+This milestone should allow the mailman to log into the app and to access the features to monitor the car either manually or automatically, and access infomation about the receivers and interact with them via notifications to inform them about their deliveries
 
 **Functional Requirements**
 
-The app shall provide a feature to stop the car.
+1. The app shall provide a feature to stop the car.
 
-The app should allow the mail man to drive the car manually via direction buttons. 
+1. The app should allow the mail man to drive the car manually via direction buttons. 
 
-The app should allow the mailman to put the car in autonomous mode via a button.
+1. The app shall provide the destination or receiver information.
 
-The app shall provide the destination information.
+1. The app shall allow the mailman check messages received from the receivers.
+
+1. The app shall provide a feature to notify the receivers to expect or pick up their deliveries
+
+1. The app should contain buttons of the options to use, up to move forward, down to move backwards, left and right.
 
 **Non-Functional Requirements**
 
-The app should contain buttons of the options to use, up to move forward, down to move backwards, left and right.
+1. The app shall have a home button on the top of the screen.
 
-The app shall have a start button on the top of the screen.
+1. The app shall display a list to scroll containing the information and location of the receiver.
 
-The start button should be unclickable (or maybe grey) once the mailman clicks on it and the directions and stop buttons clickable.
+**Assumptions**
 
-The app shall provide a grid containing the appartements’ numbers for each floor.
+The mailman has an android device
+
+The mailman is already registered and has a login and a password to access the app
+
+**Scenario**
+1. The mailman introduce his credentials
+1. Logs in as mailman
+1. The mailman has access to the features: 
+> * Manual control to control the car manually
+> * Check messages sent by receivers
+> * Notify receivers to expect a delivery 
+> * Log out.
+ 
+
+
 
 
