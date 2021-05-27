@@ -1,4 +1,4 @@
-This milestone should allow the receiver to login to the app and get notification about his mail delivery and send confirm message to the mailman after the delivery.
+This milestone should allow the receiver to login to the app and interact with the mailman about the deliveries via messages.
 
 **Functional Requirements**
 
