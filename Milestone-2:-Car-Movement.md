@@ -1,14 +1,16 @@
 In this  milestone the mailman could  control the car by using the Smart DeliRover app
+
 **Functional Requirements**
 
-The car shall be able to move forward.
-The car shall be able to move backward.
-The car shall be able to turn left.
-The car shall be able to turn right.
+1. The car shall be able to move forward.
+2. The car shall be able to move backward.
+3. The car shall be able to turn left.
+4. The car shall be able to turn right.
 
  **Non-Functional Requirements**
 
-The car shall respond to any given input within 20 second.(delay)
+1. The car shall respond to any given input within 20 second.(delay)
+2. The Cmera should work
 
 **Assumptions**
 
