@@ -151,10 +151,10 @@
 
 ## Epic feature 9: Autonomous mode
 * **User story #9.1:**
-> 1. kkkkkkkkkkkkkkkkkkkkkk
+> 1.As a mailman I want to be able to select the Autonomous mode so that I stop controlleing the car for 1 minutes.
 * **Acceptance criteria:**
-> 1. hhhhhhhhhhhhhhhhhhhhh.
-> 1. ffffffffffffffffffffffffff.
+> 1. The car should be able to drive itself.
+
 
 
 
