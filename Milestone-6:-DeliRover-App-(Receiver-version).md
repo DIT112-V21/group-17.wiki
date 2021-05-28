@@ -20,7 +20,7 @@ This milestone should allow the receiver to login to the app and interact with t
 
 1. The receiver has  already an account
 
-### Scenario**
+### Scenario
 1. The receiver introduce his credentials.
 1. Login as receiver.
 1. The Recervier Home displays the features:
