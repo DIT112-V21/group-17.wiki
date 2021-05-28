@@ -1,5 +1,5 @@
 ### Description
-Thea pp should work for the mailman and the receiver.
+The pp should work for the mailman and the receiver.
 
 **Functional Requirements**
 
