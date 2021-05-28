@@ -1,3 +1,5 @@
+## Description
+
 For this milestone the car should be connected to the android app in order to control the car through the app. 
 ## Functional Requirements
 1. The android app shall be connected to the smart-car.
