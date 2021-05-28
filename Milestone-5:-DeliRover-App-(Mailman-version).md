@@ -10,7 +10,7 @@ This milestone should allow the mailman to log into the app and to access the fe
 
 1. The mailman app version shall provide the destination or receiver information.
 
-1. The mailman app version
+1. The mailman app version shall provide a fature to check the message received
 1. The mailman app version shall provide a feature to notify the receivers to expect or pick up their deliveries
 1. The mailman app version shall contain buttons of the options to use, up to move forward, down to move backwards, left and right.
 1. The mailman app version shall provide a log out feature
