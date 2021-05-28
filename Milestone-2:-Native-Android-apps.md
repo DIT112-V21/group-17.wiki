@@ -12,22 +12,9 @@ The users need for The SmartDeliRover app to have some pleasant details such as 
 1. Upon request, the app shall display the receiver home screen
 1. Upon request, the app shall logout
 
+## Non-Functional Requirements
 
-The app should have a name SmartDeliRver
-
-The app should have a logo ![Smart DeliRover](file:///C:/Users/Dell%20e7250/Documents/MINI%20PROJECT%202021/Smart%20DeliRover.jpg)
-
-The android app shall display UI for both receiver and mailman.
-
-The android app shall have login button.
-
-The android app shall have logout button.
-
-**Non-Functional Requirements**
-
-The application should be easy to use and not complicated.
-
-The application must contain clear and distinct buttons.
-
-The app shall have standard UI patterns.
+1. The app shall have the name **SmartDeliRover**
+1. The app shall have a logo Smart DeliRover
+1. The app shall follow standard UI patterns.
 
