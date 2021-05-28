@@ -6,20 +6,20 @@ In this  milestone the mailman could  control the car by using the Smart DeliRov
 1. The car shall be able to move backward.
 1. The car shall be able to turn left.
 1. The car shall be able to turn right.
-1. The car shall be able to turn right.
 
 ## Non-Functional Requirements ##
 
-1. The car shall respond to any given input within 20 second.(delay)
-2. The Camera should work
+1. The car shall respond to any given input within 5 seconds.
 
 ## Assumptions ##
 
-1. The mailman can acsses the app
-2. The is a connected to the broker
+1. The mailman has acsses to the app
+2. The car and app are connected to the broker
 
 ## Scenario ##
-1. The mailman login (enter username and password). 
-2. The mailman press on manual controller on the "Mailman Home". 
-3. The buttons should appear to the mailman so he control the car movement.
+> 1. The mailman login (enter username and password). 
+> 1. The mailman presses on "M**anual control**" button in the "**Mailman Home**" screen. 
+> 1. The buttons appear to the mailman to control the car movements.
+> 1. The mailman clicke on the different buttons and see the car moving accordingly
+> 1. The mailman logs out
 
