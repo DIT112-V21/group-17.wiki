@@ -1,5 +1,5 @@
 ### Description
-This app should work for the mailman and the receiver.
+Thea pp should work for the mailman and the receiver.
 
 **Functional Requirements**
 
