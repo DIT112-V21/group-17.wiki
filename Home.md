@@ -12,7 +12,7 @@ This project is realized by the _**group 17**_ students and it is an open assign
 
 For moooore 🙄 _boring_ details 📚 about the project you can take a look at the 🧐[README file](https://github.com/DIT112-V21/group-17#readme).
 
-Here are the links to the Different features and milestones tackled
+Here 👇 are the links to the Different features and milestones tackled. Also the different documents related to the project.
 
 ## Features
 > * ### [Obstacle Avoidance 🚧(Self-Driving)(Assignment)](https://github.com/DIT112-V21/group-17/milestone/3)
