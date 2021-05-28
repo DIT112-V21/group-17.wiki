@@ -1,5 +1,7 @@
 ### Description
 
+The car should drive autonomously and avoid obstacles when the mailman choses the autonomous driving mode
+
 
 **Functional Requirements**
 
