@@ -11,7 +11,7 @@ The communication between the mailman and the receivers should be establishe thr
 1. Upon request, the receiver shall view the detail of the message sent to expect a delivery
 1. The receiver shall choose only either available or not available
 1. If the receiver clicks on _**Available**_ a message shall be sent to the mailman
-1. If the receiver clicks on _**Available**_ a message shall be sent to the mailman
+1. If the receiver clicks on _**Not vailable**_ a message shall be sent to the mailman
 1. Upon clicking on Not available, a popup message should appear mentioning the name of the mailman
 1. Upon clicking on Available, a popup message should appear mentioning the name of the mailman
 1. The mailman shall be able to view the messages received
