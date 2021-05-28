@@ -1,5 +1,5 @@
 ### Description
-This milestone should work for the mailman and the receiver to use  the app.
+This app should work for the mailman and the receiver.
 
 **Functional Requirements**
 
