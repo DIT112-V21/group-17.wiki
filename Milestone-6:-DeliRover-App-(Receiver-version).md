@@ -24,5 +24,5 @@ The receiver should have the possibility to login to the app and interact with t
 1. The Recervier Home displays the features:
 > * Messages
 > * Logout.
-1. The receiver checks the messages received
-1. the receiver logs out
+4. The receiver checks the messages received
+5. the receiver logs out
