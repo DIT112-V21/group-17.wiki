@@ -11,7 +11,7 @@ In this  milestone the mailman could  control the car by using the Smart DeliRov
 ## Non-Functional Requirements ##
 
 1. The car shall respond to any given input within 20 second.(delay)
-2. The Cmera should work
+2. The Camera should work
 
 ## Assumptions ##
 
