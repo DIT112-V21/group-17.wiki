@@ -1,6 +1,6 @@
 ### Description
 
-Adding some features to the app.
+The users need for The SmartDeliRover app to have some pleasant details such as the logo, a pleasnat interface easy to use and functional features.
 
 **Functional Requirements**
 
