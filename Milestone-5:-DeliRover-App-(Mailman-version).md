@@ -4,16 +4,17 @@ This milestone should allow the mailman to log into the app and to access the fe
 
 **Functional Requirements**
 
-1. The mailman app version shall provide a feature to stop the car.
-
-1. The mailman app version shall allow the mail man to drive the car manually via direction buttons. 
-
-1. The mailman app version shall provide the destination or receiver information.
-
-1. The mailman app version shall provide a fature to check the message received
-1. The mailman app version shall provide a feature to notify the receivers to expect or pick up their deliveries
-1. The mailman app version shall contain buttons of the options to use, up to move forward, down to move backwards, left and right.
-1. The mailman app version shall provide a log out feature
+1. Upon request,the mailman app version shall control the car manually via direction buttons. [Car movements requirments](https://github.com/DIT112-V21/group-17/milestone/2)
+1. Upon request, the mailman app version shall control the car to move forward
+1. Upon request, the mailman app version shall control the car to move backwards
+1. Upon request, the mailman app version shall control the car to turn left
+1. Upon request, the mailman app version shall control the car to turn right
+1. Upon request, the mailman app version shall control the car to stop
+1. Upon request, the mailman app version shall show the home screen
+1. Upon request, the mailman app version shall show the destination or receiver information.
+1. Upon request, the mailman app version shall display the list of the messages received
+1. Upon request, the mailman app version shall send a message to a receiver
+1. Upon request, the mailman app version shall log out
 
 
 
@@ -23,6 +24,7 @@ This milestone should allow the mailman to log into the app and to access the fe
 1. The app shall have a home button on the top of the screen.
 
 1. The app shall display a list to scroll containing the information and location of the receiver.
+1. The mailman app version shall contain buttons of the options to use, up to move forward, down to move backwards, left and right.
 
 **Assumptions**
 
