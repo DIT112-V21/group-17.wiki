@@ -17,20 +17,20 @@ This milestone should allow the mailman to log into the app and to access the fe
 1. Upon request, the mailman app version shall log out
 
 
-
-
 **Non-Functional Requirements**
 
 1. The app shall have a home button on the top of the screen.
-
-1. The app shall display a list to scroll containing the information and location of the receiver.
-1. The mailman app version shall contain buttons of the options to use, up to move forward, down to move backwards, left and right.
+1. The app shall display a list to scroll containing the information and the address of the receiver.
+1. The mailman app version shall provide a button with an arrow up for the car to move forward
+1. The mailman app version shall provide a button with an arrow down for the car to move backwards
+1. The mailman app version shall provide a button with an arrow left for the car to turn lef
+1. The mailman app version shall provide a button with an arrow right for the car to turn right
+1. The mailman app version shall provide a button stop for the car to stop moving
 
 **Assumptions**
 
-The mailman has an android device
-
-The mailman is already registered and has a login and a password to access the app
+1. The mailman has an android device
+1. The mailman is already registered and has a login and a password to access the app
 
 **Scenario**
 1. The mailman introduce his credentials
