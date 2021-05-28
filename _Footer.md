@@ -1,1 +1,1 @@
-                                                               📳 _Smart DeliRover_ 🚚📦
+                                                     📳  Smart DeliRover 🚚📦
