@@ -1,28 +1,22 @@
 ### Description
-The pp should work for the mailman and the receiver.
+
+Adding some features to the app.
 
 **Functional Requirements**
 
-The android app shall allow the mailman to login as a mailman.
+The app should have a name SmartDeliRver
 
-The android app shall allow the receiver to login as a reciver.
+The app should have a logo ![Smart DeliRover](file:///C:/Users/Dell%20e7250/Documents/MINI%20PROJECT%202021/Smart%20DeliRover.jpg)
 
-The android app shall allow the mailman to accsees these features.
+The android app shall display UI for both receiver and mailman.
 
-* Manual Controller
-* View list of recivers
-* check Messages
-* Notify receivers
-* logout
+The android app shall have login button.
 
-
-The android app shall allow the receiver to accsees these features.
-* Messages
-* logout
+The android app shall have logout button.
 
 **Non-Functional Requirements**
 
-The application should be easy to use and not complicated for mailman and the receiver.
+The application should be easy to use and not complicated.
 
 The application must contain clear and distinct buttons.
 
