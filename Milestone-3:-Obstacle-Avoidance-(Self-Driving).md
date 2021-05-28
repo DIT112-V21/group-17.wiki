@@ -1,7 +1,19 @@
-Functional Requirements:
-The car shall detect objects in front of it
-The car shall stop when an object is detected
-Non-Functional Requirements:
-The smart car must be detected and stopped before any accident occurs by the sensor.
+### Functional Requirements:
+1. The car shall detect objects in front of it
+1. The car shall stop when an object is detected and change direction
+### Non-Functional Requirements:
+The smart car must stop before any accident occurs.
+### Assumptions
+The car is connected to the app
+The car is fully charged
+### Scenario:
+> * The car moves forward
+> * The car detects an object
+> * The car stops
+> * The car rotates
+> * The the car moves foward
 
->This is belong to autonomous version which is got out of scope).
+***
+
+
+**_This milestone is an assignment_**
