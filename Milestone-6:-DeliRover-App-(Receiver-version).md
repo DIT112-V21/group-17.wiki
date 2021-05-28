@@ -13,7 +13,7 @@ This milestone should allow the receiver to login to the app and interact with t
 
 ### Non-Functional Requirements
 
-1. The receiver app version should contain clear and distinct buttons.(Available , not Available)
+1. The receiver app version shall contain clear and distinct buttons.(Available , not Available)
 1. The receiver app version shall provide information in English.
 
 ### Assumptions
@@ -21,7 +21,7 @@ This milestone should allow the receiver to login to the app and interact with t
 1. The receiver has  already an account
 
 ### Scenario
-1. The receiver introduce his credentials.
+1. The receiver introduces his credentials.
 1. Login as receiver.
 1. The Recervier Home displays the features:
 > * Messages
