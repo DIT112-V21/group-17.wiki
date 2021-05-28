@@ -5,9 +5,6 @@
 
 ## Introduction
 
-***
-
-
 This project is realized by the _**group 17**_ students and it is an open assignment of the course **DIT 112 System development**, of the programme **Software Engineering and Management**, thaught at The **University of Gothenburg** and by Dimitrios Platis.
 
 For moooore 🙄 _boring_ details 📚 about the project you can take a look at the 🧐[README file](https://github.com/DIT112-V21/group-17#readme).
@@ -15,18 +12,24 @@ For moooore 🙄 _boring_ details 📚 about the project you can take a look at 
 Here 👇 are the links to the Different features and milestones tackled. Also the different documents related to the project.
 
 ## Features
-> * ### [Obstacle Avoidance 🚧(Self-Driving)(Assignment)](https://github.com/DIT112-V21/group-17/milestone/3)
-> * ### [Native Android apps 📱](https://github.com/DIT112-V21/group-17/milestone/1)
-> * ### [DeliRover App connectivity 📡](https://github.com/DIT112-V21/group-17/milestone/9)
-> * ### [Car Movement🕹 ](https://github.com/DIT112-V21/group-17/milestone/2)
-> * ### [DeliRover App 🦸‍♂️🦸‍♀️ (Mailman/woman version)](https://github.com/DIT112-V21/group-17/milestone/7)
-> * ### [DeliRover App 👸🤴 (Receiver version)](https://github.com/DIT112-V21/group-17/milestone/8)
-> * ### [Notifications 📬📧](https://github.com/DIT112-V21/group-17/milestone/10)
-> * ### [Autonomous Mode 🚛📴 ](https://github.com/DIT112-V21/group-17/milestone/11)
+> * [Obstacle Avoidance 🚧(Self-Driving)(Assignment)](https://github.com/DIT112-V21/group-17/milestone/3)
+> * [Native Android apps 📱](https://github.com/DIT112-V21/group-17/milestone/1)
+> * [DeliRover App connectivity 📡](https://github.com/DIT112-V21/group-17/milestone/9)
+> * [Car Movement🕹 ](https://github.com/DIT112-V21/group-17/milestone/2)
+> * [DeliRover App 🦸‍♂️🦸‍♀️ (Mailman/woman version)](https://github.com/DIT112-V21/group-17/milestone/7)
+> * [DeliRover App 👸🤴 (Receiver version)](https://github.com/DIT112-V21/group-17/milestone/8)
+> * [Notifications 📬📧](https://github.com/DIT112-V21/group-17/milestone/10)
+> * [Autonomous Mode 🚛📴 ](https://github.com/DIT112-V21/group-17/milestone/11)
 ## Other milestones
-> * ### [Documentation 📑 ](https://github.com/DIT112-V21/group-17/milestone/15)
-> * ### [App Enhancements 🛠✨](https://github.com/DIT112-V21/group-17/milestone/12)
-> * ### [Final group report📜](https://github.com/DIT112-V21/group-17/milestone/14)
+> * [Documentation 📑 ](https://github.com/DIT112-V21/group-17/milestone/15)
+> * [App Enhancements 🛠✨](https://github.com/DIT112-V21/group-17/milestone/12)
+> * [Final group report📜](https://github.com/DIT112-V21/group-17/milestone/14)
+
+## Documentation
+> * [User manual](https://github.com/DIT112-V21/group-17/wiki/User-Manual)
+> * [User stories backlog](https://github.com/DIT112-V21/group-17/wiki/User-stories-backlog)
+
+
 
 
 
