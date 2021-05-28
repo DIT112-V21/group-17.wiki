@@ -33,7 +33,7 @@ This milestone should allow the mailman to log into the app and to access the fe
 1. The mailman is already registered and has a login and a password to access the app
 
 **Scenario**
-1. The mailman introduce his credentials
+1. The mailman introduces his credentials
 1. Logs in as mailman
 1. The mailman has access to the features: 
 > * Manual control to control the car manually
