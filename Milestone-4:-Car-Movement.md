@@ -3,11 +3,11 @@ The Delirover 🚚 should be monitored manually via the Smart DeliRover app 📱
 
 ## Functional Requirements
 
-1. The car shall be able to move forward.
-1. The car shall be able to move backward.
-1. The car shall be able to turn left.
-1. The car shall be able to turn right.
-1. The car shall stop.
+1. Upon request, the car shall be able to move forward.
+1. Upon request, the car shall be able to move backward.
+1. Upon request, the car shall be able to turn left.
+1. Upon request, the car shall be able to turn right.
+1. Upon request, the car shall stop.
 
 ## Non-Functional Requirements ##
 
