@@ -35,7 +35,7 @@
 * **User story #2.3: Logout**
 
 > 1. As a user (Mailman and Receiver), I want to be able to logout from the app so that to maintain the privacy.
-* **Acceptance criteria**
+* **Acceptance criteria:**
 > 1. The app should shows the logout button in both screens (Receiver and Mailman).
 
 
@@ -71,7 +71,7 @@
 
 ##  Epic feature 5: DeliRover App (Mailman version)
 * **User story #5.1: Start manually**
-1. * As a mailman, I want to have a start button for manual control so that I can start the car.
+> 1. As a mailman, I want to have a start button for manual control so that I can start the car.
 * **Acceptance criteria:**
 > 1. The app should have a visible start button on the screen called ”Car control”.
 > 1. The start button once been clicked by user the car should start moving.
@@ -128,7 +128,7 @@
 
 ***
 ## Epic feature 7: Notifications
-* **User story #7.1: **
+* **User story #7.1:**
 > 1. kkkkkkkkkkkkkkkkkkkkkk
 * **Acceptance criteria:**
 > 1. hhhhhhhhhhhhhhhhhhhhh.
@@ -139,7 +139,7 @@
 ***
 
 ## Epic feature 8: Documentation
-* **User story #8.1: **
+* **User story #8.1:** 
 > 1. kkkkkkkkkkkkkkkkkkkkkk
 * **Acceptance criteria:**
 > 1. hhhhhhhhhhhhhhhhhhhhh.
@@ -150,7 +150,7 @@
 ***
 
 ## Epic feature 9: Autonomous mode
-* **User story #9.1: **
+* **User story #9.1:**
 > 1. kkkkkkkkkkkkkkkkkkkkkk
 * **Acceptance criteria:**
 > 1. hhhhhhhhhhhhhhhhhhhhh.
@@ -160,7 +160,7 @@
 
 ***
 ## Epic feature 10:App Enhancement
-* **User story #10.1: **
+* **User story #10.1:**
 > 1. kkkkkkkkkkkkkkkkkkkkkk
 * **Acceptance criteria:**
 > 1. hhhhhhhhhhhhhhhhhhhhh.
