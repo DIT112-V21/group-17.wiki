@@ -20,6 +20,6 @@ In this  milestone the mailman could  control the car by using the Smart DeliRov
 > 1. The mailman login (enter username and password). 
 > 1. The mailman presses on "M**anual control**" button in the "**Mailman Home**" screen. 
 > 1. The buttons appear to the mailman to control the car movements.
-> 1. The mailman clicke on the different buttons and see the car moving accordingly
+> 1. The mailman clicks on the different buttons and see the car moving accordingly
 > 1. The mailman logs out
 
