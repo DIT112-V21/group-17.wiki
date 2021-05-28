@@ -1,7 +1,6 @@
 ### Description
-In the last sprint the app should be ready when running the code and make sure there  are no bugs in the system.
+The app should be ready to be delivered, runs the code without errors and make sure there  are no bugs or anomalies in the system.
 
-**Functional Requirements**
 
 1. There should fix all bugs in the project code.
 
