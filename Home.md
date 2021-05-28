@@ -14,17 +14,19 @@ For moooore 🙄 _boring_ details 📚 about the project you can take a look at 
 
 Here are the links to the Different features and milestones tackled
 
-# Features
+## Features
+> * ### [Obstacle Avoidance 🚧(Self-Driving)(Assignment)](https://github.com/DIT112-V21/group-17/milestone/3)
+> * ### [Native Android apps 📱](https://github.com/DIT112-V21/group-17/milestone/1)
+> * ### [DeliRover App connectivity 📡](https://github.com/DIT112-V21/group-17/milestone/9)
+> * ### [Car Movement🕹 ](https://github.com/DIT112-V21/group-17/milestone/2)
+> * ### [DeliRover App 🦸‍♂️🦸‍♀️ (Mailman/woman version)](https://github.com/DIT112-V21/group-17/milestone/7)
+> * ### [DeliRover App 👸🤴 (Receiver version)](https://github.com/DIT112-V21/group-17/milestone/8)
+> * ### [Notifications 📬📧](https://github.com/DIT112-V21/group-17/milestone/10)
+> * ### [Autonomous Mode 🚛📴 ](https://github.com/DIT112-V21/group-17/milestone/11)
+## Other milestones
+> * ### [Documentation 📑 ](https://github.com/DIT112-V21/group-17/milestone/15)
+> * ### [App Enhancements 🛠✨](https://github.com/DIT112-V21/group-17/milestone/12)
+> * ### [Final group report📜](https://github.com/DIT112-V21/group-17/milestone/14)
 
-***
 
-> * [Obstacle Avoidance (Self-Driving)(Assignment)](https://github.com/DIT112-V21/group-17/milestone/3)
-> * [Native Android apps](https://github.com/DIT112-V21/group-17/milestone/1)
-> * [DeliRover App connectivity](https://github.com/DIT112-V21/group-17/milestone/9)
-> * [Car Movement](https://github.com/DIT112-V21/group-17/milestone/2)
-> * [DeliRover App 🦸‍♂️🦸‍♀️ (Mailman/woman version)](https://github.com/DIT112-V21/group-17/milestone/7)
-> * [DeliRover App 👸🤴 (Receiver version)](https://github.com/DIT112-V21/group-17/milestone/8)
-> * [📬 Notifications 📧](https://github.com/DIT112-V21/group-17/milestone/10)
-> * [🚛📴 Autonomous Mode](https://github.com/DIT112-V21/group-17/milestone/11)
 
-Other milestones
