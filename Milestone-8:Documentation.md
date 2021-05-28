@@ -43,13 +43,13 @@ To make sure the user or reader does not have difficulties to understand the pro
 > 1. The user story issue shall define the treated user story
 > 1. The bug issue shall describe the bug 
 > 1. The bug issue shall have the scenario to get the bug
-> 1. The bug issue shall have the mention [BUG] in the title
-> 1. The bugFix issue shall have the mention [BUGFIX] in the title
+> 1. The bug issue shall have the mention **[BUG]** in the title
+> 1. The bugFix issue shall have the mention **[BUGFIX]** in the title
 > 1. The bugFix issue shall describe the source of the bug
 > 1. The bugFix issue shall described a proposed solution
-> 1. The problem issue shall have the mention [PROBLEM] in the title
+> 1. The problem issue shall have the mention **[PROBLEM]** in the title
 > 1. The problem issue shall describe the problem found that is not necessarily a bug
-> 1. The problem issue shall have the mention [PROBLEMFIX] in the title
+> 1. The problem issue shall have the mention **[PROBLEMFIX]** in the title
 > 1. The problemFix issue shall suggest a solution
 
 * ### The user manual ###
