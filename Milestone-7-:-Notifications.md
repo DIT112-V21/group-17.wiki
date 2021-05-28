@@ -16,14 +16,14 @@ The communication between the mailman and the receivers should be establishe thr
 1. Upon clicking on Available, a popup message should appear mentioning the name of the mailman
 1. The mailman shall be able to view the messages received
 1. Upon request, the mailman app version shall send pick up delivery message to the receiver
-1. Upon clicking on Pick up, a popup message should appear confirming message sent and mentioning the name of the receiver
+1. Upon clicking on _**Pick up**_, a popup message should appear confirming message sent and mentioning the name of the receiver
 1. A message shall be sent upon clicking on _**Pick Up**_ to the receiver
 1. A confirmation button shall appear to the receiver if the message received is "Pick up"
 1. If the title of the message is Expect, Available and Not available buttons shall appear to the receiver
 1. If the title of the message is Avalable, "pick up" button shall appear to the mailman
-1. Upon clicking on "Confirm" a message shall be sent to the mailman
-1. Upon clicking on "Confirm", a popup message should appear mentioning the name of the mailman
-1. Upon clicking on "Confirm", the button shall be disabled
+1. Upon clicking on _**Confirm**_ a message shall be sent to the mailman
+1. Upon clicking on _**Confirm**_, a popup message should appear mentioning the name of the mailman
+1. Upon clicking on _**Confirm**_, the button shall be disabled
 1. upon clicking on the message title, a message dialog shall appear
 1. The message dialog shall display the message sender's name
 1. The message dialog shall display the message content
