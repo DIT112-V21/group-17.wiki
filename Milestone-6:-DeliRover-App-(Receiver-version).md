@@ -1,24 +1,22 @@
 ### Description
 
-This milestone should allow the receiver to login to the app and interact with the mailman about the deliveries via messages.
+The receiver should have the possibility to login to the app and interact with the mailman about the deliveries via messages.
 
 ### Functional Requirements
 
  
-1. The receiver app version shall allow the receiver to view messages sent by the mailman
-1. The receiver app version shall allow the receiver to inform the mailman of his availability or not to receive a delivery 
-1. The receiver app version shall allow the receiver to send a confirm that he/she picked up the mail.
-1. The receiver app version shall allow the receiver to log out whenever he want.
-1. The receiver app version shall allow the mailman to access Messages features.
+1. Upon request, the receiver app version shall display messages sent by the mailman
+1. Upon request, the app version shall send messages to the mailman
+1. Upon request, the receiver shall be able to log out
 
 ### Non-Functional Requirements
 
-1. The receiver app version shall contain clear and distinct buttons.(Available , not Available)
+1. The receiver app version shall contain clear and distinct buttons.
 1. The receiver app version shall provide information in English.
 
 ### Assumptions
-
-1. The receiver has  already an account
+1. The receiver is registered in the system
+1. The receiver knows the username and a password
 
 ### Scenario
 1. The receiver introduces his credentials.
@@ -26,3 +24,5 @@ This milestone should allow the receiver to login to the app and interact with t
 1. The Recervier Home displays the features:
 > * Messages
 > * Logout.
+1. The receiver checks the messages received
+1. the receiver logs out
