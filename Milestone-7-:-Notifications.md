@@ -29,3 +29,21 @@ The communication between the mailman and the receivers should be establishe thr
 1. The message dialog shall display the message content
 1. The message dialog shall display the time the message was received 
 
+## Assumptions
+1. The mailman is logged in
+1. The receiver is logged in
+
+## Scenario
+
+> 1. The mailman clicks on Notify receivers
+> 1. The mailman choses the receivers and click on Expect button corresponding each receiver
+> 1. The receiver receives a message to expect a delivery
+> 1. The receiver click on available
+> 1. The mailman checks his list of messages
+> 1. The mailman click on pick up
+> 1. The receiver checks the list of messages
+> 1. The receiver clicks on confirm
+> 1. The mailman checks the messages
+> 1. The mailman view the people who confirmed
+> 1. The mailman delivers mails using the car ! Vroom Vromm!!
+
