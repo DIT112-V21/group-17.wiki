@@ -59,6 +59,11 @@ Acceptance criteria:
 The mqtt connection should persist when browsing from a screen to another.
 The connection should be broken only when the mailman decides to disconnect by pressin the button disconnect.
 
+User story #3.3: MQTT disconnection
+As a mailman, I want to be able to stop controlling the car when I'm done with mail deliveries so that I don’t waste energy of the car and the controlling device.
+Acceptance criteria:
+The disconnection should be done once the mailman exits the control screen
+The app should show a pop notification confirming disconnection from the mqtt.
 
 
 
