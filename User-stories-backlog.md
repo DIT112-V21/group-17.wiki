@@ -97,7 +97,7 @@ As a mailman, I want to have a camera view on my app screen when I monitor the c
 > * The view should be on the top part of the "Car control" screen.
 > * Direction buttons should be visible underneath the camera view.
 
-##  📝User story #5.4: Home screen
+##  📝User story #5.5: Home screen
 As a mailman I want to have a home screen so that I can choose the feature that I want to use.
 ### Acceptance criteria:
 > * The home screen should show”manual control” button
@@ -106,12 +106,12 @@ As a mailman I want to have a home screen so that I can choose the feature that 
 > * The home screen should show”Notify receivers” button
 > * The home screen should show”Logout” button
 
-##  📝User story #5.5: Pickup confirmation message UI
+##  📝User story #5.6: Pickup confirmation message UI
 As a mailman I want to be able to see the sender and the short title of the confirmation message so that I don't waste time reading the messages.
 ### Acceptance criteria:
 > * A “pick up” button should show for each confirmation message item on the list
 
-##  📝User story #5.6: Start manually
+##  📝User story #5.7: Start manually
 As a mailman, I want to have a start button for manual control so that I can start the car.
 ### Acceptance criteria:
 > * The app should have a start button on the screen called ”Manual control”.
@@ -137,7 +137,7 @@ As a receiver, I want to to log out from the app so that I keep my privacy secur
 
 # Epic feature 7: Notifications
 
-##  📝User stroy 7:1: Dialog message
+##  📝User stroy #7:1: Dialog message
 As a mailman, I want to see the details and contents of the messages I get when I click on them so that I don't miss them
 ### Acceptance criteria:
 > * A pop-up dialog message should appear once the mailman clicks on the message.
@@ -176,30 +176,30 @@ As a receiver, I want to be able to see all the messages sent from the mailman s
 ### Acceptance criteria:
 > * The list should display all received messages
 
-##  📝User story 7.8: Expect delivery notification
+##  📝User story #7.8: Expect delivery notification
 As a receiver I want to be notified when I have mail so that I expect it
 ### Acceptance criteria:
 > * The receiver should receive a notification via the app to expect a delivery
 > * The mailman should define delivery destinations
 
-##  📝User story 7.9: Pick-up notification:
+##  📝User story #7.9: Pick-up notification:
 As a receiver I want to be notified of the arrival of the mail so that I can pick it up.
 ### Acceptance criteria:
 > * A notification should pop up when the car arrives at the destination with an option to confirm the pick up.
 > * The confirmation button or link should notify the mailman that the receiver has picked up his/her delivery.
 
-##  📝User story 7.10: Pick-up confirmation:
+##  📝User story #7.10: Pick-up confirmation:
 As a receiver I want to be able to confirm the delivery pick-up so that the mailman delivers mail to the next receiver.
 ### Acceptance criteria:
 > * The app should show a button to confirm pick up.
 
-##  📝User story 7.11:
+##  📝User story #7.11: Mailman Messages
 As a mailman, I want to be able to contact the receivers so they have information about their deliveries
 ### Acceptance criteria:
 > * The message should be predefined and the mailman shouldn’t write the message
 > * The message is send upon clicking on a button
 
-##  📝User story 7.12:
+##  📝User story 7.12:Receiver Messages
 As a Receiver, I want to be able to check messages that I received from the mailman so I know when the mail will arrive.
 ### Acceptance criteria:
 > * The message should be predefined and the mailman shouldn’t write the message
