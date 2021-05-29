@@ -170,3 +170,8 @@ User story #7.6: Display the list of messages for the mailman
 As a mailman, I want the app to display the list of all the messages that I received from the receivers so that I keep the traceability.
 Acceptance criteria:
 The list should display all received messages
+
+User story #7.7: Display the list of messages for the receiver
+As a receiver, I want to be able to see all the messages sent from the mailman so I know if I need to expect a mail and if I need to pick it up
+Acceptance criteria:
+The list should display all received messages
