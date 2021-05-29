@@ -23,5 +23,12 @@ A pop-up dialog message should appear once the mailman clicks on the message.
 The message should display the title, ID, the name of te sender, and content and time of reception .
 The dialog pop-up should contain "Close" button to close the window.
 
+User story : UI android app
+As a user (Mailman and Receiver), I want a good interface so that I can use the app easily without getting confused or frustrated.
+Acceptance criteria:
+The UI has a good visual and simple to use. 
+All the app components: buttons, text fields and links should be functional.
+
+
 
 
