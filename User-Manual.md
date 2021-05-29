@@ -43,16 +43,61 @@ Allow the mailman to control the car to move in different direction backward,for
 The mailman now can go back to the MAILMAN HOME and press on  "**LOGOUT** " button.
 
 * To login as a receiver you need to type the username and the password
+
 ![9](https://user-images.githubusercontent.com/81171274/120050463-aaf99500-c01d-11eb-9d3f-3ce11ad3f168.jpg)
 
 * Once you login as receiver you will directly encounter the "**RECEIVER HOME**"
+
 ![10](https://user-images.githubusercontent.com/81171274/120050440-a6cd7780-c01d-11eb-8a31-f161bebfd718.jpg)
 
 * The receiver home display two button "**MESSAGES**" and a "**LOGOUT**"
+
 * MESSAGES allow the receiver to check if he/she has any new message from the mailman.
+
 ![11](https://user-images.githubusercontent.com/81171274/120050443-a7660e00-c01d-11eb-92b5-307b7ce3ce17.jpg)
+
 * The receiver can see that there is a message from the mailman and he/she can read the whole message by press on "**EXPECT**"
+
 ![12](https://user-images.githubusercontent.com/81171274/120050444-a7660e00-c01d-11eb-8170-47203224adbf.jpg)
+
+* After seen this message the receiver can decide if he/she is "**AVAILABLE**"  or  "**NOT AVAILABLE**" to receive the mail.
+
+* If the reciver press on avaliable a confirmation message will send to mailman
+
+![13](https://user-images.githubusercontent.com/81171274/120050445-a8973b00-c01d-11eb-924f-a406e9eb8d94.jpg)
+
+* When the mailman login again he can see the receiver message and he just need to press on "**pick up**" to send the mail 
+
+![14](https://user-images.githubusercontent.com/81171274/120050446-a8973b00-c01d-11eb-9418-3148a2d29bfd.jpg)
+
+* Now the mailman can send the message to receiver to pick up his/her mail, the mail should be now outside the door of the receiver.
+
+![1 7](https://user-images.githubusercontent.com/81171274/120053502-d040d000-c02a-11eb-91a1-61a8072006e8.jpg)
+
+
+
+* Once the receiver login and press on **MESSAGES** , he/she can see the mailman message that the mail 
+
+![15](https://user-images.githubusercontent.com/81171274/120050448-a92fd180-c01d-11eb-8022-9ff4aab9d422.jpg)
+
+![16](https://user-images.githubusercontent.com/81171274/120050450-a92fd180-c01d-11eb-8077-7ea79e7a739d.jpg)
+
+![17](https://user-images.githubusercontent.com/81171274/120050452-a9c86800-c01d-11eb-99dc-ed569745bed0.jpg)
+
+
+
+![18](https://user-images.githubusercontent.com/81171274/120050455-aa60fe80-c01d-11eb-9e76-1e85a60f01e2.jpg)
+
+
+
+
+
+
+
+
+is out side and he just need to confirm the delivery by press 
+
+
 
 
 
