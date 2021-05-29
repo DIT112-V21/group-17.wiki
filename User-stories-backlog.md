@@ -192,3 +192,10 @@ User story 7.10: Pick-up confirmation:
 As a receiver I want to be able to confirm the delivery pick-up so that the mailman delivers mail to the next receiver.
 Acceptance criteria:
 The app should show a button to confirm pick up.
+
+User story 7.11:
+As a mailman, I want to be able to contact the receivers so they have information about their deliveries
+Acceptance criteria:
+The message should be predefined and the mailman shouldn’t write the message
+The message is send upon clicking on a button
+
