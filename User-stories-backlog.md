@@ -1,3 +1,6 @@
+<div class="text-white bg-blue mb-2">
+  .text-white on .bg-blue
+</div>
 ## Epic feature 1 : Obstacle Avoidance (Self Driving)
 
 ### User story #1.1: Avoid an obstacle(Autonomous mode)
