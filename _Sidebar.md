@@ -13,7 +13,7 @@
 > * [Milestone 8: Autonomous mode](https://github.com/DIT112-V21/group-17/wiki/Milestone-8:-Autonomous-mode)
 
 ## Other Milestones
-> * [Milestone 9:Documentation](https://github.com/DIT112-V21/group-17/wiki/Milestone-9:-Documentation)
+> * [Milestone 9: Documentation](https://github.com/DIT112-V21/group-17/wiki/Milestone-9:-Documentation)
 > * [Milestone 10: App Enhancement](https://github.com/DIT112-V21/group-17/wiki/Milestone-10:-App-Enhancement)
 
 ## Relevent documents
