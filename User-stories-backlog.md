@@ -149,3 +149,8 @@ User story #7.2: Expect delivery
 As a mailman I want to  be able to send notifications to the receiver so that the expect a delivery.
 A button “Expect” should appear beside the destination on the list
 When the mailman clicks on he button a pop should appear to confirm that the message has been sent 
+
+User story #7.3: Check messages (receiver)
+As a receiver, I want to be able to see the mailman messages so that I have information about my deliveries
+The app should display see notifications to expect a delivery when the mailman send it
+The receiver should see notifications to confirm pickup a delivery when the mailman send it.
