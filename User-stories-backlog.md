@@ -206,3 +206,17 @@ The message should be predefined and the mailman shouldn’t write the message
 The message is send upon clicking on a button
 
 Epic feature 8: Autonomous mode
+
+User story 8.1: Autonomous mode
+As a car monitor I want the car to move forward and stop to deliver mails.
+Acceptance criteria
+The car should stop every 5 meters.
+The car should wait 30 seconds the time for the receiver picks up the mail.
+The control buttons should be disabled
+
+User story #8.2: Obstacle notification
+As a car monitor I want to be notified when the car confronts an obstacle so that I can take control of it manually.
+Acceptance criteria:
+The car should stop when facing an obstacle and send a notification
+The device should vibrate upon receiving an obstacle notification
+The app
