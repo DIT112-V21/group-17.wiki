@@ -9,6 +9,7 @@ Our goal is to make you safe by staying at home and bring your mail until your d
 After you open the app you can see the following screen:
 
 * **Main Page**
+![1](https://user-images.githubusercontent.com/81171274/120055823-caea8200-c038-11eb-82f9-7174275acdd8.jpg)
 
 ![1 1](https://user-images.githubusercontent.com/81171274/120051726-09287700-c022-11eb-97ae-c7906de8c5df.jpg)
 
@@ -106,7 +107,6 @@ The mailman now can go back to the MAILMAN HOME and press on  "**LOGOUT** " butt
 ![20](https://user-images.githubusercontent.com/81171274/120054268-47786300-c02f-11eb-991d-194f5755e5f5.jpg)
   
 ![21](https://user-images.githubusercontent.com/81171274/120054277-50693480-c02f-11eb-92d9-ebd840337a97.jpg)
-
 
 
 
