@@ -204,3 +204,5 @@ As a Receiver, I want to be able to check messages that I received from the mail
 Acceptance criteria:
 The message should be predefined and the mailman shouldn’t write the message
 The message is send upon clicking on a button
+
+Epic feature 8: Autonomous mode
