@@ -10,12 +10,13 @@
 > * [Milestone 5: DeliRover App (Mailman version)](https://github.com/DIT112-V21/group-17/wiki/Milestone-5:-DeliRover-App-(Mailman-version))
 > * [Milestone 6: DeliRover App (Receiver version)](https://github.com/DIT112-V21/group-17/wiki/Milestone-6:-DeliRover-App-(Receiver-version))
 > * [Milestone 7: Notifications](https://github.com/DIT112-V21/group-17/wiki/Milestone-7-:-Notifications)
-
+> * [Milestone 8: Autonomous mode](https://github.com/DIT112-V21/group-17/wiki/Milestone-8:-Autonomous-mode)
 
 ## Other Milestones
-Milestone 8:Documentation
-Milestone 9: Autonomous mode
-Milestone 10: App Enhancement
-Milestone11:Final Group Report
-User Manual
-User stories backlog
+> * [Milestone 9:Documentation](https://github.com/DIT112-V21/group-17/wiki/Milestone-9:-Documentation)
+> * [Milestone 10: App Enhancement](https://github.com/DIT112-V21/group-17/wiki/Milestone-10:-App-Enhancement)
+
+## Relevent documents
+> * [Milestone11: Final Group Report](https://github.com/DIT112-V21/group-17/wiki/Milestone11:Final-Group-Report)
+> * [User Manual](https://github.com/DIT112-V21/group-17/wiki/User-Manual)
+> * [User stories backlog](https://github.com/DIT112-V21/group-17/wiki/User-stories-backlog)
