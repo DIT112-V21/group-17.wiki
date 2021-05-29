@@ -1,7 +1,6 @@
 
 ## Epic feature 1:  Obstacle Avoidance (Self-Driving)
 
-
 * **User story #1.1:Obstacle detection**
 
 > 1. As a mailman I want for the car to stop when it detects an obstacle so that it doesn't crash.
