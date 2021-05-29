@@ -219,4 +219,4 @@ As a car monitor I want to be notified when the car confronts an obstacle so tha
 Acceptance criteria:
 The car should stop when facing an obstacle and send a notification
 The device should vibrate upon receiving an obstacle notification
-The app
+The app should give a choice of controlling the car manually or continueing the autonomous mode
