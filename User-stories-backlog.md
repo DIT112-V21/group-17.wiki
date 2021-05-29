@@ -53,7 +53,7 @@ As a mailman, I want to connect the app to the car in order to monitor it.
 ### Acceptance criteria:
 * > The app should be linked to the car using MQTT online broker connection
 
-##  📝User story #3.2: Mqtt sustainability(out of scope not secure)
+##  📝User story #3.2: MQTT sustainability (out of scope, not secure)
 As a mailman, I don’t want to reconnect the smart car when I switch windows so I don't loose control of the car.
 ### Acceptance criteria:
 > * The mqtt connection should persist when browsing from a screen to another.
@@ -205,7 +205,7 @@ As a Receiver, I want to be able to check messages that I received from the mail
 > * The message should be predefined and the mailman shouldn’t write the message
 > * The message is send upon clicking on a button
 
-# Epic feature 8: Autonomous mode
+# Epic feature 8: Autonomous mode (Out of scope)
 
 ##  📝User story 8.1: Autonomous mode
 As a car monitor I want the car to move forward and stop to deliver mails.
