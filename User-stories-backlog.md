@@ -107,3 +107,7 @@ The home screen should show”Check messages” button
 The home screen should show”Notify receivers” button
 The home screen should show”Logout” button
 
+User story #5.5: Pickup confirmation message UI
+As a mailman I want to be able to see the sender and the short title of the confirmation message so that I don't waste time reading the messages.
+Acceptance criteria:
+A “pick up” button should show for each confirmation message item on the list
