@@ -5,9 +5,11 @@
 
 ## Introduction
 
-This project is realized by the _**group 17**_ students and it is an open assignment of the course **DIT 112 System development**, of the programme **Software Engineering and Management**, thaught at The **University of Gothenburg** and by Dimitrios Platis.
+This project is realized by the _**group 17**_ students. It is an open assignment of the course **DIT 112 System development**, of the programme **Software Engineering and Management**, thaught at The **University of Gothenburg** and supervised by Dimitrios Platis.
 
-For moooore 🙄 _boring_ details 📚 about the project you can take a look at the 🧐[README file](https://github.com/DIT112-V21/group-17#readme).
+Our project is about createing an app that allows the mailman to control a delivery-car to deliver (obviously) mails to the appropriate receiver. 
+
+For moooore 🙄 _boring_ details 📚 about the project: what is it about, why and how, you can take a look at the 🧐[README file](https://github.com/DIT112-V21/group-17#readme).
 
 Here 👇 are the links to the Different features and milestones tackled. Also the different documents related to the project.
 
