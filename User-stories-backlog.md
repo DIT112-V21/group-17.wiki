@@ -150,7 +150,7 @@
 ***
 
 ## Epic feature 9: Autonomous mode
-* **User story #9.1:**
+* **User story #9.1:**Autonomas mode
 > 1.As a mailman I want to be able to select the Autonomous mode so that I stop controlleing the car for 1 minutes.
 * **Acceptance criteria:**
 > 1. The car should be able to drive itself.
@@ -160,11 +160,11 @@
 
 ***
 ## Epic feature 10:App Enhancement
-* **User story #10.1:**
-> 1. kkkkkkkkkkkkkkkkkkkkkk
+* **User story #10.1:No bug
+> 1. As a user I want the app to login and logout on the app without any problem. 
 * **Acceptance criteria:**
-> 1. hhhhhhhhhhhhhhhhhhhhh.
-> 1. ffffffffffffffffffffffffff.
+> 1. The app work good.
+
 
 
 
