@@ -207,7 +207,7 @@ As a Receiver, I want to be able to check messages that I received from the mail
 
 # Epic feature 8: Autonomous mode (Out of scope)
 
-##  📝User story 8.1: Autonomous mode
+##  📝User story #8.1: Autonomous mode
 As a car monitor I want the car to move forward and stop to deliver mails.
 ### Acceptance criteria
 > * The car should stop every 5 meters.
