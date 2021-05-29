@@ -135,3 +135,13 @@ User story #6.3: Log out(receiver)
 As a receiver, I want to to log out from the app so that I keep my privacy secure
 Acceptance criteria:
 The receiver should logout through the logout button on the receiver home screen
+
+Epic feature 7: Notifications
+
+User stroy 7:1: Dialog message
+As a mailman, I want to see the details and contents of the messages I get when I click on them so that I don't miss them
+Acceptance criteria:
+A pop-up dialog message should appear once the mailman clicks on the message.
+The message should display the ID, the name of the sender, the title and content.
+The dialog pop-up should contain "Close" button to close the window.
+
