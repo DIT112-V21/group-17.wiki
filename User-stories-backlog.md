@@ -111,3 +111,10 @@ User story #5.5: Pickup confirmation message UI
 As a mailman I want to be able to see the sender and the short title of the confirmation message so that I don't waste time reading the messages.
 Acceptance criteria:
 A “pick up” button should show for each confirmation message item on the list
+
+User story #5.6: Start manually
+As a mailman, I want to have a start button for manual control so that I can start the car.
+Acceptance criteria:
+The app should have a start button on the screen called ”Manual control”.
+The start button once been clicked by the mailman, the connection to the car should be established 
+A popup message should appear to confirm the connection establishment.
