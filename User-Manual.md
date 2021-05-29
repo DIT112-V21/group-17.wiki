@@ -28,16 +28,21 @@ This is a prapare page you just need to press on **"GET STARTED!"**
 
 * "**MANUAl CONTROLLER**" 
 Allow the mailman to control the car to move in different direction backward,forward,left, and right. The mailman can stop the car when it reaches the destination,he can see the  movement of the car through the camera.
-![SMCE](https://user-images.githubusercontent.com/81171274/120052056-acc65700-c023-11eb-97bc-98887152e59c.png)  ![5](https://user-images.githubusercontent.com/81171274/120050433-9d440f80-c01d-11eb-89f4-162609f12e0e.jpg)
+
+![SMCE](https://user-images.githubusercontent.com/81171274/120052056-acc65700-c023-11eb-97bc-98887152e59c.png) ![5](https://user-images.githubusercontent.com/81171274/120050433-9d440f80-c01d-11eb-89f4-162609f12e0e.jpg)
 
 * The mailman can go back to** MAILMAN HOME** by press on **HOME**
+
 * "**VIEW LIST OF RECEIVERS**" allow the mailman to see all the registered Receivers in the system. This list show the name , id and address of the receiver.
+
 ![6](https://user-images.githubusercontent.com/81171274/120050459-aa60fe80-c01d-11eb-927c-a3bd355ce112.jpg)
 
 * The mailman now need to select the Receiver that he want to send the mail to him/her so he press on "**NOTIFY RECEIVERS**" button.
+
 ![7 7](https://user-images.githubusercontent.com/81171274/120052369-58bc7200-c025-11eb-97a5-72dd979bfa48.jpg)
 
 * After selecting the receiver,the mailman send a message to him/her that he will expect a message .he can do that by press on "**EXPECT**" button.
+
 ![8](https://user-images.githubusercontent.com/81171274/120050462-aaf99500-c01d-11eb-9586-8f8db7851c21.jpg)
 
 The mailman now can go back to the MAILMAN HOME and press on  "**LOGOUT** " button.
@@ -96,11 +101,7 @@ The mailman now can go back to the MAILMAN HOME and press on  "**LOGOUT** " butt
 
 * If the receiver is not ready t pick the mail he/she press on** NOT AVALIBLE**
 
-![22](https://user-images.githubusercontent.com/81171274/120054599-2749a380-c031-11eb-98eb-686ee0b0f1c5.jpg)
-
-![20](https://user-images.githubusercontent.com/81171274/120054268-47786300-c02f-11eb-991d-194f5755e5f5.jpg)
-
-![21](https://user-images.githubusercontent.com/81171274/120054277-50693480-c02f-11eb-92d9-ebd840337a97.jpg)
+![22](https://user-images.githubusercontent.com/81171274/120054599-2749a380-c031-11eb-98eb-686ee0b0f1c5.jpg)    ![20](https://user-images.githubusercontent.com/81171274/120054268-47786300-c02f-11eb-991d-194f5755e5f5.jpg)    ![21](https://user-images.githubusercontent.com/81171274/120054277-50693480-c02f-11eb-92d9-ebd840337a97.jpg)
 
 
 
