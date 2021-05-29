@@ -175,3 +175,9 @@ User story #7.7: Display the list of messages for the receiver
 As a receiver, I want to be able to see all the messages sent from the mailman so I know if I need to expect a mail and if I need to pick it up
 Acceptance criteria:
 The list should display all received messages
+
+User story 7.8: Expect delivery notification
+As a receiver I want to be notified when I have mail so that I expect it
+Acceptance criteria:
+The receiver should receive a notification via the app to expect a delivery
+The mailman should define delivery destinations
