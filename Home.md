@@ -11,7 +11,7 @@ Our project is about createing an app that allows the mailman to control a deliv
 
 For moooore 🙄 _boring_ details 📚 about the project: what is it about, why and how, you can take a look at the 🧐[README file](https://github.com/DIT112-V21/group-17#readme).
 
-Here 👇 are the links to the Different features and milestones tackled. Also the different documents related to the project.
+Here 👇 are the links to the Different features and milestones tackled. Also, the different documents related to the project.
 
 ## Features
 > * [Obstacle Avoidance 🚧(Self-Driving)(Assignment)](https://github.com/DIT112-V21/group-17/milestone/3)
