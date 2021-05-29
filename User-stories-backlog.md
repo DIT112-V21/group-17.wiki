@@ -165,3 +165,8 @@ User story #7.5: Send messages(mailman)
 As a mailman I want to be able to send messages to the receivers so that I inform them to expect or pickup a delivery.
 Acceptance criteria:
 The mailman should send standard message to expect or pickup a delivery via the corresponding buttons to each action
+
+User story #7.6: Display the list of messages for the mailman
+As a mailman, I want the app to display the list of all the messages that I received from the receivers so that I keep the traceability.
+Acceptance criteria:
+The list should display all received messages
