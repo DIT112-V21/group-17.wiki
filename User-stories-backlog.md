@@ -85,4 +85,9 @@ As a mailman, I want to be able to see the list of receivers stored in the app s
 Acceptance criteria:
 The list should display the name, ID and the address of the receivers
 
+User story 5.3: Stop manually
+As a mailman, I want to have a stop button for manual control so that I can stop the car.
+Acceptance criteria:
+The app should have a visible stop button on the top of the screen .
+The stop button should be disabled once the user clicks on it.
 
