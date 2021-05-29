@@ -97,126 +97,126 @@ As a mailman, I want to have a camera view on my app screen when I monitor the c
 > * The view should be on the top part of the "Car control" screen.
 > * Direction buttons should be visible underneath the camera view.
 
-User story #5.4: Home screen
-https://github.com/DIT112-V21/group-17/issues/90
+## User story #5.4: Home screen
 As a mailman I want to have a home screen so that I can choose the feature that I want to use.
-Acceptance criteria:
-The home screen should show”manual control” button
-The home screen should show”Vien the list of receivers” button
-The home screen should show”Check messages” button
-The home screen should show”Notify receivers” button
-The home screen should show”Logout” button
+### Acceptance criteria:
+> * The home screen should show”manual control” button
+> * The home screen should show”Vien the list of receivers” button
+> * The home screen should show”Check messages” button
+> * The home screen should show”Notify receivers” button
+> * The home screen should show”Logout” button
 
-User story #5.5: Pickup confirmation message UI
+## User story #5.5: Pickup confirmation message UI
 As a mailman I want to be able to see the sender and the short title of the confirmation message so that I don't waste time reading the messages.
-Acceptance criteria:
-A “pick up” button should show for each confirmation message item on the list
+### Acceptance criteria:
+> * A “pick up” button should show for each confirmation message item on the list
 
-User story #5.6: Start manually
+## User story #5.6: Start manually
 As a mailman, I want to have a start button for manual control so that I can start the car.
-Acceptance criteria:
-The app should have a start button on the screen called ”Manual control”.
-The start button once been clicked by the mailman, the connection to the car should be established 
-A popup message should appear to confirm the connection establishment.
+### Acceptance criteria:
+> * The app should have a start button on the screen called ”Manual control”.
+> * The start button once been clicked by the mailman, the connection to the car should be established 
+> * A popup message should appear to confirm the connection establishment.
 
-Epic features 6: DeliRover App (Receiver version)
+# Epic features 6: DeliRover App (Receiver version)
 
-User story #6.1: Cofirmation button UI
+## User story #6.1: Cofirmation button UI
 As a receiver I want to be able to confirm mail pick up so that the mailman continues delivering to the next receiver
-Acceptance criteria:
-The app should show a button to confirm pick up.
+### Acceptance criteria:
+> * The app should show a button to confirm pick up.
 
-User story #6.2: Pick-Up Notification UI (Receiver Layout)
+## User story #6.2: Pick-Up Notification UI (Receiver Layout)
 As a receiver I want get see a message  when my mail has arrived to its destination so that I can pick it up.
-Acceptance criteria:
-A message should show having the mention pick up
+### Acceptance criteria:
+> * A message should show having the mention pick up
 
-User story #6.3: Log out(receiver)
+## User story #6.3: Log out(receiver)
 As a receiver, I want to to log out from the app so that I keep my privacy secure
-Acceptance criteria:
-The receiver should logout through the logout button on the receiver home screen
+### Acceptance criteria:
+> * The receiver should logout through the logout button on the receiver home screen
 
-Epic feature 7: Notifications
+# Epic feature 7: Notifications
 
-User stroy 7:1: Dialog message
+## User stroy 7:1: Dialog message
 As a mailman, I want to see the details and contents of the messages I get when I click on them so that I don't miss them
-Acceptance criteria:
-A pop-up dialog message should appear once the mailman clicks on the message.
-The message should display the ID, the name of the sender, the title and content.
-The dialog pop-up should contain "Close" button to close the window.
+### Acceptance criteria:
+> * A pop-up dialog message should appear once the mailman clicks on the message.
+> * The message should display the ID, the name of the sender, the title and content.
+> * The dialog pop-up should contain "Close" button to close the window.
 
-User story #7.2: Expect delivery
+## User story #7.2: Expect delivery
 As a mailman I want to  be able to send notifications to the receiver so that the expect a delivery.
-A button “Expect” should appear beside the destination on the list
-When the mailman clicks on he button a pop should appear to confirm that the message has been sent 
+### Acceptance criteria:
+> * A button “Expect” should appear beside the destination on the list
+> * When the mailman clicks on he button a pop should appear to confirm that the message has been sent 
 
-User story #7.3: Check messages (receiver)
+## User story #7.3: Check messages (receiver)
 As a receiver, I want to be able to see the mailman messages so that I have information about my deliveries
-The app should display see notifications to expect a delivery when the mailman send it
-The receiver should see notifications to confirm pickup a delivery when the mailman send it.
+### The app should display see notifications to expect a delivery when the mailman send it
+> * The receiver should see notifications to confirm pickup a delivery when the mailman send it.
 
-User story #7.4: Check messages (mailman)
+## User story #7.4: Check messages (mailman)
 As a mailman, I want to be able to check messages that I received from the receivers so I know when they are available or confirm a pickup.
-Acceptance criteria:
-The list should display the title of the message
-The list should have pickup button when the title of the message received is available
+### Acceptance criteria:
+> * The list should display the title of the message
+> * The list should have pickup button when the title of the message received is available
 
-User story #7.5: Send messages(mailman)
+## User story #7.5: Send messages(mailman)
 As a mailman I want to be able to send messages to the receivers so that I inform them to expect or pickup a delivery.
-Acceptance criteria:
-The mailman should send standard message to expect or pickup a delivery via the corresponding buttons to each action
+### Acceptance criteria:
+> * The mailman should send standard message to expect or pickup a delivery via the corresponding buttons to each action
 
-User story #7.6: Display the list of messages for the mailman
+## User story #7.6: Display the list of messages for the mailman
 As a mailman, I want the app to display the list of all the messages that I received from the receivers so that I keep the traceability.
-Acceptance criteria:
-The list should display all received messages
+### Acceptance criteria:
+> * The list should display all received messages
 
-User story #7.7: Display the list of messages for the receiver
+## User story #7.7: Display the list of messages for the receiver
 As a receiver, I want to be able to see all the messages sent from the mailman so I know if I need to expect a mail and if I need to pick it up
-Acceptance criteria:
-The list should display all received messages
+### Acceptance criteria:
+> * The list should display all received messages
 
-User story 7.8: Expect delivery notification
+## User story 7.8: Expect delivery notification
 As a receiver I want to be notified when I have mail so that I expect it
-Acceptance criteria:
-The receiver should receive a notification via the app to expect a delivery
-The mailman should define delivery destinations
+### Acceptance criteria:
+> * The receiver should receive a notification via the app to expect a delivery
+> * The mailman should define delivery destinations
 
-User story 7.9: Pick-up notification:
+## User story 7.9: Pick-up notification:
 As a receiver I want to be notified of the arrival of the mail so that I can pick it up.
-Acceptance criteria:
-A notification should pop up when the car arrives at the destination with an option to confirm the pick up.
-The confirmation button or link should notify the mailman that the receiver has picked up his/her delivery.
+### Acceptance criteria:
+> * A notification should pop up when the car arrives at the destination with an option to confirm the pick up.
+> * The confirmation button or link should notify the mailman that the receiver has picked up his/her delivery.
 
-User story 7.10: Pick-up confirmation:
+## User story 7.10: Pick-up confirmation:
 As a receiver I want to be able to confirm the delivery pick-up so that the mailman delivers mail to the next receiver.
-Acceptance criteria:
-The app should show a button to confirm pick up.
+### Acceptance criteria:
+> * The app should show a button to confirm pick up.
 
-User story 7.11:
+## User story 7.11:
 As a mailman, I want to be able to contact the receivers so they have information about their deliveries
-Acceptance criteria:
-The message should be predefined and the mailman shouldn’t write the message
-The message is send upon clicking on a button
+### Acceptance criteria:
+> * The message should be predefined and the mailman shouldn’t write the message
+> * The message is send upon clicking on a button
 
-User story 7.12:
+## User story 7.12:
 As a Receiver, I want to be able to check messages that I received from the mailman so I know when the mail will arrive.
-Acceptance criteria:
-The message should be predefined and the mailman shouldn’t write the message
-The message is send upon clicking on a button
+### Acceptance criteria:
+> * The message should be predefined and the mailman shouldn’t write the message
+> * The message is send upon clicking on a button
 
-Epic feature 8: Autonomous mode
+# Epic feature 8: Autonomous mode
 
-User story 8.1: Autonomous mode
+## User story 8.1: Autonomous mode
 As a car monitor I want the car to move forward and stop to deliver mails.
-Acceptance criteria
-The car should stop every 5 meters.
-The car should wait 30 seconds the time for the receiver picks up the mail.
-The control buttons should be disabled
+### Acceptance criteria
+> * The car should stop every 5 meters.
+> * The car should wait 30 seconds the time for the receiver picks up the mail.
+> * The control buttons should be disabled
 
-User story #8.2: Obstacle notification
+## User story #8.2: Obstacle notification
 As a car monitor I want to be notified when the car confronts an obstacle so that I can take control of it manually.
-Acceptance criteria:
-The car should stop when facing an obstacle and send a notification
-The device should vibrate upon receiving an obstacle notification
-The app should give a choice of controlling the car manually or continueing the autonomous mode
+### Acceptance criteria:
+> * The car should stop when facing an obstacle and send a notification
+> * The device should vibrate upon receiving an obstacle notification
+> * The app should give a choice of controlling the car manually or continueing the autonomous mode
