@@ -35,67 +35,67 @@ As a mailman, I want to see the logo of the app appear on my phone screen so tha
 > * The logo should represent the context of the app
 > * The logo should have a car with the name of the app on it
 
-User story #2.5:App Name
+## User story #2.5:App Name
 As a mailman, I want to see the name of the app so that I can distinguish it from the other apps I have on my phone
-Acceptance criteria:
-The name should be Smart DeliRover
+### Acceptance criteria:
+* > The name should be Smart DeliRover
 
-User story #2.6: Logout
+## User story #2.6: Logout
 As a user (Mailman and Receiver), I want to be able to logout from the app so that I maintain my privacy.
-Acceptance criteria:
-The app should show the logout button in both versions (Receiver and Mailman).
-A pop up message should appear to confirm the logout
+### Acceptance criteria:
+> * The app should show the logout button in both versions (Receiver and Mailman).
+> * A pop up message should appear to confirm the logout
 
-Epic feature 3: DeliRover App connectivity
+# Epic feature 3: DeliRover App connectivity
 
-User story #3.1: MQTT connection
+## User story #3.1: MQTT connection
 As a mailman, I want to connect the app to the car in order to monitor it.
-Acceptance criteria:
-The app should be linked to the car using MQTT online broker connection
+### Acceptance criteria:
+* > The app should be linked to the car using MQTT online broker connection
 
-User story #3.2: Mqtt sustainability(out of scope not secure)
+## User story #3.2: Mqtt sustainability(out of scope not secure)
 As a mailman, I don’t want to reconnect the smart car when I switch windows so I don't loose control of the car.
-Acceptance criteria:
-The mqtt connection should persist when browsing from a screen to another.
-The connection should be broken only when the mailman decides to disconnect by pressin the button disconnect.
+### Acceptance criteria:
+> * The mqtt connection should persist when browsing from a screen to another.
+> * The connection should be broken only when the mailman decides to disconnect by pressin the button disconnect.
 
-User story #3.3: MQTT disconnection
+## User story #3.3: MQTT disconnection
 As a mailman, I want to be able to stop controlling the car when I'm done with mail deliveries so that I don’t waste energy of the car and the controlling device.
-Acceptance criteria:
-The disconnection should be done once the mailman exits the control screen
-The app should show a pop notification confirming disconnection from the mqtt.
+### Acceptance criteria:
+> * The disconnection should be done once the mailman exits the control screen
+> * The app should show a pop notification confirming disconnection from the mqtt.
 
-Epic feature 4: Car Movement
+# Epic feature 4: Car Movement
 
-User story #4.1: Car directions
+## User story #4.1: Car directions
 As a mailman I want to control the car manually via buttons so that I deliver the mail.
-Acceptance criteria:
-the buttons should be up to move forward,down for backward, left for left, and right to the right 
-The app should have “Stop” button to stop the car
+### Acceptance criteria:
+> * the buttons should be up to move forward,down for backward, left for left, and right to the right 
+> * The app should have “Stop” button to stop the car
 
-Epic feature 5: DeliRover App (Mailman version)
+# Epic feature 5: DeliRover App (Mailman version)
 
-User story #5.1: Available or not Available
+## User story #5.1: Available or not Available
 As a receiver I want to be able to inform the mailman if available or not available to expect the delivery
-Acceptance criteria
-The app should display two buttons”Available an “Not available” to the receiver when an “Expect delivery” message is received from the mailman
+### Acceptance criteria
+> * The app should display two buttons”Available an “Not available” to the receiver when an “Expect delivery” message is received from the mailman
 
-User story #5.2:  List of receivers
+## User story #5.2:  List of receivers
 As a mailman, I want to be able to see the list of receivers stored in the app so that I know more details about to whom and to where I deliver the mail.
-Acceptance criteria:
-The list should display the name, ID and the address of the receivers
+### Acceptance criteria:
+> * The list should display the name, ID and the address of the receivers
 
-User story 5.3: Stop manually
+## User story 5.3: Stop manually
 As a mailman, I want to have a stop button for manual control so that I can stop the car.
-Acceptance criteria:
-The app should have a visible stop button on the top of the screen .
-The stop button should be disabled once the user clicks on it.
+### Acceptance criteria:
+> * The app should have a visible stop button on the top of the screen .
+> * The stop button should be disabled once the user clicks on it.
 
-User story #5.4: Camera
+## User story #5.4: Camera
 As a mailman, I want to have a camera view on my app screen when I monitor the car so I can see where the car goes through its camera sensor.
-Acceptance criteria:
-The view should be on the top part of the "Car control" screen.
-Direction buttons should be visible underneath the camera view.
+### Acceptance criteria:
+> * The view should be on the top part of the "Car control" screen.
+> * Direction buttons should be visible underneath the camera view.
 
 User story #5.4: Home screen
 https://github.com/DIT112-V21/group-17/issues/90
