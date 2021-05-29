@@ -131,3 +131,7 @@ As a receiver I want get see a message  when my mail has arrived to its destinat
 Acceptance criteria:
 A message should show having the mention pick up
 
+User story #6.3: Log out(receiver)
+As a receiver, I want to to log out from the app so that I keep my privacy secure
+Acceptance criteria:
+The receiver should logout through the logout button on the receiver home screen
