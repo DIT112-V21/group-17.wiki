@@ -101,7 +101,11 @@ The mailman now can go back to the MAILMAN HOME and press on  "**LOGOUT** " butt
 
 * If the receiver is not ready t pick the mail he/she press on** NOT AVALIBLE**
 
-![22](https://user-images.githubusercontent.com/81171274/120054599-2749a380-c031-11eb-98eb-686ee0b0f1c5.jpg)   ![20](https://user-images.githubusercontent.com/81171274/120054268-47786300-c02f-11eb-991d-194f5755e5f5.jpg)   ![21](https://user-images.githubusercontent.com/81171274/120054277-50693480-c02f-11eb-92d9-ebd840337a97.jpg)
+![22](https://user-images.githubusercontent.com/81171274/120054599-2749a380-c031-11eb-98eb-686ee0b0f1c5.jpg) 
+
+![20](https://user-images.githubusercontent.com/81171274/120054268-47786300-c02f-11eb-991d-194f5755e5f5.jpg)
+  
+![21](https://user-images.githubusercontent.com/81171274/120054277-50693480-c02f-11eb-92d9-ebd840337a97.jpg)
 
 
 
