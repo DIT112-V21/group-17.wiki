@@ -1,5 +1,5 @@
 ## Home
-[Smart DeliRover home page](https://github.com/DIT112-V21/group-17/wiki)
+> * [Smart DeliRover home page](https://github.com/DIT112-V21/group-17/wiki)
 
 ## Features (SRS, domain assumptions and scenarios)
 
