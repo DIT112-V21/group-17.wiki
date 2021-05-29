@@ -32,11 +32,12 @@ Allow the mailman to control the car to move in different direction backward,for
 ![6](https://user-images.githubusercontent.com/81171274/120056241-2fa6dc00-c03b-11eb-875a-23b2ed145222.jpg)
 
 * The mailman now need to select the Receiver that he want to send the mail to him/her so he press on "**NOTIFY RECEIVERS**" button.
-* After selecting the receiver,the mailman send a message to him/her that he will expect a message .he can do that by press on "**EXPECT**" button.
+
+* After selecting ,the mailman press on "**EXPECT**" button so the receiver receive a message.
 
 ![7](https://user-images.githubusercontent.com/81171274/120056240-2f0e4580-c03b-11eb-8a9a-8f897fc7bcfa.jpg)    ![8](https://user-images.githubusercontent.com/81171274/120056238-2f0e4580-c03b-11eb-9afc-cce170273f62.jpg)
 
-The mailman now can go back to the MAILMAN HOME and press on  "**LOGOUT** " button.
+The mailman now can go back to the **MAILMAN HOME** and press on  "**LOGOUT** " button.
 
 * To **LOGIN AS A RECEIVER** you need to type the username and the password
 * Once you login as receiver you will directly encounter the "**RECEIVER HOME**"
@@ -60,13 +61,16 @@ The mailman now can go back to the MAILMAN HOME and press on  "**LOGOUT** " butt
 
 * Now the mailman can send the message to receiver to pick up his/her mail, the mail should be now outside the door of the receiver.
 
-![17](https://user-images.githubusercontent.com/81171274/120056228-2d448200-c03b-11eb-8007-318e118d603f.jpg)
 
 
 * Once the receiver login and press on **MESSAGES** , he/she can see the mailman message.
 
 
-![18](https://user-images.githubusercontent.com/81171274/120056227-2cabeb80-c03b-11eb-968a-841727010b12.jpg)  ![19](https://user-images.githubusercontent.com/81171274/120056226-2cabeb80-c03b-11eb-9f64-5d28c6de08bd.jpg)   ![20](https://user-images.githubusercontent.com/81171274/120056223-2c135500-c03b-11eb-80b1-302cfca4bfce.jpg)
+![18](https://user-images.githubusercontent.com/81171274/120056227-2cabeb80-c03b-11eb-968a-841727010b12.jpg)  ![19](https://user-images.githubusercontent.com/81171274/120056226-2cabeb80-c03b-11eb-9f64-5d28c6de08bd.jpg) 
+![17](https://user-images.githubusercontent.com/81171274/120056228-2d448200-c03b-11eb-8007-318e118d603f.jpg)
+
+
+ ![20](https://user-images.githubusercontent.com/81171274/120056223-2c135500-c03b-11eb-80b1-302cfca4bfce.jpg)
 
 * If the receiver is not ready t pick the mail he/she press on** NOT AVALIBLE** and a message send to the mailman
 
