@@ -46,6 +46,13 @@ Acceptance criteria:
 The app should show the logout button in both versions (Receiver and Mailman).
 A pop up message should appear to confirm the logout
 
+Epic feature 3: DeliRover App connectivity
+
+User story #3.1: MQTT connection
+As a mailman, I want to connect the app to the car in order to monitor it.
+Acceptance criteria:
+The app should be linked to the car using MQTT online broker connection
+
 
 
 
