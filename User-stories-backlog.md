@@ -16,4 +16,12 @@ Password field shouldn’t show the password
 The app should provide two different login buttons one for Mailman and the other for Receiver to login.
 If the credentials are wrong a message should appear mentioning "wrong credentials"
 
+User story message dialog popup
+As a mailman, I want to see the sender and content of the message I get when I click on it so that I don't miss the details
+Acceptance criteria:
+A pop-up dialog message should appear once the mailman clicks on the message.
+The message should display the title, ID, the name of te sender, and content and time of reception .
+The dialog pop-up should contain "Close" button to close the window.
+
+
 
