@@ -125,3 +125,9 @@ User story #6.1: Cofirmation button UI
 As a receiver I want to be able to confirm mail pick up so that the mailman continues delivering to the next receiver
 Acceptance criteria:
 The app should show a button to confirm pick up.
+
+User story #6.2: Pick-Up Notification UI (Receiver Layout)
+As a receiver I want get see a message  when my mail has arrived to its destination so that I can pick it up.
+Acceptance criteria:
+A message should show having the mention pick up
+
