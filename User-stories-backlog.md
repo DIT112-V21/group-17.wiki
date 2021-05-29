@@ -91,3 +91,10 @@ Acceptance criteria:
 The app should have a visible stop button on the top of the screen .
 The stop button should be disabled once the user clicks on it.
 
+User story #5.4: Camera
+As a mailman, I want to have a camera view on my app screen when I monitor the car so I can see where the car goes through its camera sensor.
+Acceptance criteria:
+The view should be on the top part of the "Car control" screen.
+Direction buttons should be visible underneath the camera view.
+
+
