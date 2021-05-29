@@ -5,8 +5,8 @@ The receiver should have the possibility to login to the app and interact with t
 ### Functional Requirements
 
  
-1. Upon request, the receiver app version shall display messages sent by the mailman
-1. Upon request, the app version shall send messages to the mailman
+1. Upon request, the receiver app version shall display messages sent by the mailman.
+1. Upon request, the app version shall send messages to the mailman.
 1. Upon request, the receiver shall be able to log out
 
 ### Non-Functional Requirements
