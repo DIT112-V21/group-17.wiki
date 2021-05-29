@@ -73,5 +73,16 @@ Acceptance criteria:
 the buttons should be up to move forward,down for backward, left for left, and right to the right 
 The app should have “Stop” button to stop the car
 
+Epic feature 5: DeliRover App (Mailman version)
+
+User story #5.1: Available or not Available
+As a receiver I want to be able to inform the mailman if available or not available to expect the delivery
+Acceptance criteria
+The app should display two buttons”Available an “Not available” to the receiver when an “Expect delivery” message is received from the mailman
+
+User story #5.2:  List of receivers
+As a mailman, I want to be able to see the list of receivers stored in the app so that I know more details about to whom and to where I deliver the mail.
+Acceptance criteria:
+The list should display the name, ID and the address of the receivers
 
 
