@@ -12,7 +12,7 @@
 > * [Milestone 7: Notifications](https://github.com/DIT112-V21/group-17/wiki/Milestone-7-:-Notifications)
 > * [Milestone 8: Autonomous mode](https://github.com/DIT112-V21/group-17/wiki/Milestone-8:-Autonomous-mode)
 
-## Other Milestones
+### Other Milestones
 > * [Milestone 9: Documentation](https://github.com/DIT112-V21/group-17/wiki/Milestone-9:-Documentation)
 > * [Milestone 10: App Enhancement](https://github.com/DIT112-V21/group-17/wiki/Milestone-10:-App-Enhancement)
 
