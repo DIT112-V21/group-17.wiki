@@ -1,7 +1,10 @@
 ## Home
 
 
-## Features (SRS, domain assumptions and scenarios).
+## Features (SRS, domain assumptions and scenarios)
+
+***
+
 > * [Milestone 1: Obstacle Avoidance (Self Driving)](https://github.com/DIT112-V21/group-17/wiki/Milestone-1:-Obstacle-Avoidance-(Self-Driving))
 > * [Milestone 2: Native Android apps](https://github.com/DIT112-V21/group-17/wiki/Milestone-2:-Native-Android-apps)
 > * [Milestone 3: DeliRover App connectivity](https://github.com/DIT112-V21/group-17/wiki/Milestone-3:-DeliRover-App-connectivity)
