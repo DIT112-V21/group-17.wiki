@@ -118,3 +118,10 @@ Acceptance criteria:
 The app should have a start button on the screen called ”Manual control”.
 The start button once been clicked by the mailman, the connection to the car should be established 
 A popup message should appear to confirm the connection establishment.
+
+Epic features 6: DeliRover App (Receiver version)
+
+User story #6.1: Cofirmation button UI
+As a receiver I want to be able to confirm mail pick up so that the mailman continues delivering to the next receiver
+Acceptance criteria:
+The app should show a button to confirm pick up.
