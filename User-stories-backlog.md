@@ -154,3 +154,9 @@ User story #7.3: Check messages (receiver)
 As a receiver, I want to be able to see the mailman messages so that I have information about my deliveries
 The app should display see notifications to expect a delivery when the mailman send it
 The receiver should see notifications to confirm pickup a delivery when the mailman send it.
+
+User story #7.4: Check messages (mailman)
+As a mailman, I want to be able to check messages that I received from the receivers so I know when they are available or confirm a pickup.
+Acceptance criteria:
+The list should display the title of the message
+The list should have pickup button when the title of the message received is available
