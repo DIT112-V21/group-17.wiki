@@ -160,3 +160,8 @@ As a mailman, I want to be able to check messages that I received from the recei
 Acceptance criteria:
 The list should display the title of the message
 The list should have pickup button when the title of the message received is available
+
+User story #7.5: Send messages(mailman)
+As a mailman I want to be able to send messages to the receivers so that I inform them to expect or pickup a delivery.
+Acceptance criteria:
+The mailman should send standard message to expect or pickup a delivery via the corresponding buttons to each action
