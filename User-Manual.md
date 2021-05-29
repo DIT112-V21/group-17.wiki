@@ -9,7 +9,9 @@ Our goal is to make you safe by staying at home and bring your mail until your d
 After you open the app you can see the following screen:
 
 * **Main Page**  
-
+<p align="center">
+  <img width="225" height="460" src="https://user-images.githubusercontent.com/81171274/120055854-fa00f380-c038-11eb-9157-beaad6cb5944.jpg">
+</p>
 ![1 (1)](https://user-images.githubusercontent.com/81171274/120055854-fa00f380-c038-11eb-9157-beaad6cb5944.jpg)
 
 This is a prapare page , you just need to press on **"GET STARTED!"**
