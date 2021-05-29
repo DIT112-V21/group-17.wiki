@@ -97,4 +97,13 @@ Acceptance criteria:
 The view should be on the top part of the "Car control" screen.
 Direction buttons should be visible underneath the camera view.
 
+User story #5.4: Home screen
+https://github.com/DIT112-V21/group-17/issues/90
+As a mailman I want to have a home screen so that I can choose the feature that I want to use.
+Acceptance criteria:
+The home screen should show”manual control” button
+The home screen should show”Vien the list of receivers” button
+The home screen should show”Check messages” button
+The home screen should show”Notify receivers” button
+The home screen should show”Logout” button
 
