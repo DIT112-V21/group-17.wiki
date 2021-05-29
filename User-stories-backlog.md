@@ -199,3 +199,8 @@ Acceptance criteria:
 The message should be predefined and the mailman shouldn’t write the message
 The message is send upon clicking on a button
 
+User story 7.12:
+As a Receiver, I want to be able to check messages that I received from the mailman so I know when the mail will arrive.
+Acceptance criteria:
+The message should be predefined and the mailman shouldn’t write the message
+The message is send upon clicking on a button
