@@ -5,7 +5,7 @@
 
 ## Introduction
 
-This project is realized by the _**group 17**_ students. It is an open assignment of the course **DIT 112 System development**, of the programme **Software Engineering and Management**, thaught at The **University of Gothenburg** and supervised by [Dimitris Platis](https://platis.solutions/) (free advertisement 😉 believe us!) .
+This project is realized by the _**group 17**_ students. It is an open assignment of the course **DIT 112 System development**, of the programme **Software Engineering and Management**, thaught at The **University of Gothenburg** and supervised by [Dimitris Platis](https://platis.solutions/) (free advertisement! 😉 believe us!) .
 
 Our project is about createing an app that allows the mailman to control a delivery-car to deliver (obviously) mails to the appropriate receiver. 
 
