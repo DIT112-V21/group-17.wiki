@@ -29,6 +29,14 @@ Acceptance criteria:
 The UI has a good visual and simple to use. 
 All the app components: buttons, text fields and links should be functional.
 
+App Logo
+As a mailman, I want to see the logo of the app appear on my phone screen so that I can distinguish it from the other apps I have on my phone
+Acceptance criteria:
+The logo should represent the context of the app
+The logo should have a car with the name of the app on it
+
+
+
 
 
 
