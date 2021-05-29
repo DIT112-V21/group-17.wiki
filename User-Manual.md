@@ -66,7 +66,8 @@ The mailman now can go back to the MAILMAN HOME and press on  "**LOGOUT** " butt
 
 ![13](https://user-images.githubusercontent.com/81171274/120050445-a8973b00-c01d-11eb-924f-a406e9eb8d94.jpg)
 
-* When the mailman login again he can see the receiver message and he just need to press on "**pick up**" to send the mail 
+* When the mailman login again he can see the receiver message and he just need to press on "**pick up**" to send the mail
+![19](https://user-images.githubusercontent.com/81171274/120054377-ea30e180-c02f-11eb-90f4-8badd3c8dc1c.jpg) 
 
 ![14](https://user-images.githubusercontent.com/81171274/120050446-a8973b00-c01d-11eb-9418-3148a2d29bfd.jpg)
 
@@ -80,7 +81,12 @@ The mailman now can go back to the MAILMAN HOME and press on  "**LOGOUT** " butt
 
 ![15](https://user-images.githubusercontent.com/81171274/120050448-a92fd180-c01d-11eb-8022-9ff4aab9d422.jpg)
 
+
+
 ![16](https://user-images.githubusercontent.com/81171274/120050450-a92fd180-c01d-11eb-8077-7ea79e7a739d.jpg)
+
+
+
 
 ![17](https://user-images.githubusercontent.com/81171274/120050452-a9c86800-c01d-11eb-99dc-ed569745bed0.jpg)
 
@@ -88,6 +94,13 @@ The mailman now can go back to the MAILMAN HOME and press on  "**LOGOUT** " butt
 
 ![18](https://user-images.githubusercontent.com/81171274/120050455-aa60fe80-c01d-11eb-9e76-1e85a60f01e2.jpg)
 
+* If the receiver is not ready t pick the mail he/she press on** NOT AVALIBLE**
+
+![22](https://user-images.githubusercontent.com/81171274/120054599-2749a380-c031-11eb-98eb-686ee0b0f1c5.jpg)
+
+![20](https://user-images.githubusercontent.com/81171274/120054268-47786300-c02f-11eb-991d-194f5755e5f5.jpg)
+
+![21](https://user-images.githubusercontent.com/81171274/120054277-50693480-c02f-11eb-92d9-ebd840337a97.jpg)
 
 
 
@@ -95,7 +108,6 @@ The mailman now can go back to the MAILMAN HOME and press on  "**LOGOUT** " butt
 
 
 
-is out side and he just need to confirm the delivery by press 
 
 
 
