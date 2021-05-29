@@ -12,7 +12,6 @@ After you open the app you can see the following screen:
 <p align="center">
   <img width="225" height="460" src="https://user-images.githubusercontent.com/81171274/120055854-fa00f380-c038-11eb-9157-beaad6cb5944.jpg">
 </p>
-![1 (1)](https://user-images.githubusercontent.com/81171274/120055854-fa00f380-c038-11eb-9157-beaad6cb5944.jpg)
 
 This is a prapare page , you just need to press on **"GET STARTED!"**
 
