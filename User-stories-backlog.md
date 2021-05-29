@@ -145,3 +145,7 @@ A pop-up dialog message should appear once the mailman clicks on the message.
 The message should display the ID, the name of the sender, the title and content.
 The dialog pop-up should contain "Close" button to close the window.
 
+User story #7.2: Expect delivery
+As a mailman I want to  be able to send notifications to the receiver so that the expect a delivery.
+A button “Expect” should appear beside the destination on the list
+When the mailman clicks on he button a pop should appear to confirm that the message has been sent 
