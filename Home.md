@@ -19,7 +19,7 @@ Here 👇 are the links to the Different features and milestones tackled. Also t
 > * [DeliRover App 🦸‍♂️🦸‍♀️ (Mailman/woman version)](https://github.com/DIT112-V21/group-17/milestone/7)
 > * [DeliRover App 👸🤴 (Receiver version)](https://github.com/DIT112-V21/group-17/milestone/8)
 > * [Notifications 📬📧](https://github.com/DIT112-V21/group-17/milestone/10)
-> * [Autonomous Mode 🚛📴 ](https://github.com/DIT112-V21/group-17/milestone/11)
+> * [Autonomous Mode 🚛📴 ](https://github.com/DIT112-V21/group-17/milestone/11) Sounds fancy right😎! Well don't get very excited about it, we didn't have enough time to implement it but maybe in the future 😉.
 ## Other milestones
 > * [Documentation 📑 ](https://github.com/DIT112-V21/group-17/milestone/15)
 > * [App Enhancements 🛠✨](https://github.com/DIT112-V21/group-17/milestone/12)
