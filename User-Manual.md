@@ -9,6 +9,15 @@ Our goal is to make you safe by staying at home and bring your mail until your d
 After you open the app you can see the following screen:
 
 * **Main Page**
+
+
+
+
+![1 (1)](https://user-images.githubusercontent.com/81171274/120055854-fa00f380-c038-11eb-9157-beaad6cb5944.jpg)
+
+
+![1 (1)](https://user-images.githubusercontent.com/81171274/120055854-fa00f380-c038-11eb-9157-beaad6cb5944.jpg)
+
 ![1](https://user-images.githubusercontent.com/81171274/120055823-caea8200-c038-11eb-82f9-7174275acdd8.jpg)
 
 ![1 1](https://user-images.githubusercontent.com/81171274/120051726-09287700-c022-11eb-97ae-c7906de8c5df.jpg)
