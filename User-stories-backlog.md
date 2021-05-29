@@ -65,7 +65,13 @@ Acceptance criteria:
 The disconnection should be done once the mailman exits the control screen
 The app should show a pop notification confirming disconnection from the mqtt.
 
+Epic feature 4: Car Movement
 
+User story #4.1: Car directions
+As a mailman I want to control the car manually via buttons so that I deliver the mail.
+Acceptance criteria:
+the buttons should be up to move forward,down for backward, left for left, and right to the right 
+The app should have “Stop” button to stop the car
 
 
 
