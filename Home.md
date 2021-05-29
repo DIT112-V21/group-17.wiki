@@ -31,7 +31,7 @@ Here 👇 are the links to the Different features and milestones tackled. Also t
 
 ## Contributers
 > * [Leila Bencheikh](https://github.com/Leililou)
-> * [Maab Mohammed Ali](https://github.com/MaabMohammedali)
+> * [Maab Mohammedali](https://github.com/MaabMohammedali)
 > * [Sven Hagenfors](https://github.com/SvenHagenfors)
 > * [Sofia Sjöblad](https://github.com/sjoblads)
 > * [Elif Sayeed Yaqoub](https://github.com/Eliflili)
