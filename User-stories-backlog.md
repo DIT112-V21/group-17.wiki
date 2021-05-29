@@ -187,3 +187,8 @@ As a receiver I want to be notified of the arrival of the mail so that I can pic
 Acceptance criteria:
 A notification should pop up when the car arrives at the destination with an option to confirm the pick up.
 The confirmation button or link should notify the mailman that the receiver has picked up his/her delivery.
+
+User story 7.10: Pick-up confirmation:
+As a receiver I want to be able to confirm the delivery pick-up so that the mailman delivers mail to the next receiver.
+Acceptance criteria:
+The app should show a button to confirm pick up.
