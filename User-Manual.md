@@ -55,20 +55,16 @@ The mailman now can go back to the **MAILMAN HOME** and press on  "**LOGOUT** " 
 
 ![13](https://user-images.githubusercontent.com/81171274/120056232-2ddd1880-c03b-11eb-88b5-a1edefec761b.jpg)   ![14](https://user-images.githubusercontent.com/81171274/120056231-2ddd1880-c03b-11eb-8e07-041ed8a3ae68.jpg)
 
-* When the mailman login again he will the  message and he just need to press on "**pick up**" to send the mail
+* When the mailman login again and press on **CHECK MESSAGE** button in **MAILMAN HOME** he will the  message from the receiver that he is avalible to pick the mail.The mailman just need to press on "**pick up**" to send the mail.
 
 ![16](https://user-images.githubusercontent.com/81171274/120056229-2d448200-c03b-11eb-8bf3-2a339d4e3995.jpg)  ![15](https://user-images.githubusercontent.com/81171274/120056230-2ddd1880-c03b-11eb-827c-678b123a5422.jpg)
 
-* Now the mailman can send the message to receiver to pick up his/her mail, the mail should be now outside the door of the receiver.
 
+* Once the receiver login and press on **MESSAGES** , he/she can see the mailman message that the mail is outside his/her door. The receiver need to confirm that he received the mail , so he press on **Confoirm pickup**.
 
+![17](https://user-images.githubusercontent.com/81171274/120056228-2d448200-c03b-11eb-8007-318e118d603f.jpg)   ![18](https://user-images.githubusercontent.com/81171274/120056227-2cabeb80-c03b-11eb-968a-841727010b12.jpg)  
 
-* Once the receiver login and press on **MESSAGES** , he/she can see the mailman message.
-
-
-![18](https://user-images.githubusercontent.com/81171274/120056227-2cabeb80-c03b-11eb-968a-841727010b12.jpg)  ![19](https://user-images.githubusercontent.com/81171274/120056226-2cabeb80-c03b-11eb-9f64-5d28c6de08bd.jpg) 
-![17](https://user-images.githubusercontent.com/81171274/120056228-2d448200-c03b-11eb-8007-318e118d603f.jpg)
-
+Now the confirmation message from the receiver was sent to the mailman.The mail can see the message after login and press on **CHECK MESSAGE** button.
 
  ![20](https://user-images.githubusercontent.com/81171274/120056223-2c135500-c03b-11eb-80b1-302cfca4bfce.jpg)
 
