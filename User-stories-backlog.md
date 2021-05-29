@@ -181,3 +181,9 @@ As a receiver I want to be notified when I have mail so that I expect it
 Acceptance criteria:
 The receiver should receive a notification via the app to expect a delivery
 The mailman should define delivery destinations
+
+User story 7.9: Pick-up notification:
+As a receiver I want to be notified of the arrival of the mail so that I can pick it up.
+Acceptance criteria:
+A notification should pop up when the car arrives at the destination with an option to confirm the pick up.
+The confirmation button or link should notify the mailman that the receiver has picked up his/her delivery.
