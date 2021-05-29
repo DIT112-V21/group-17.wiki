@@ -82,13 +82,32 @@
 * **Acceptance criteria:**
 > 1. The view should be on the top part of the "Car control" screen.
 > 1. Direction buttons should be visible underneath the camera view.
+
+* **User story #5.4:** 
+> 1. As a mailman I want to have buttons to monitor the car
+* **Acceptance criteria:**
+> 1. The buttons should be in the bottom of the screen easily reached.
+
+* **User story #5.5:** 
+> 1. As a mailman, I want to be able to see the list of receivers stored in the app so that I know where to deliver the mail.
+* **Acceptance criteria:**
+> 1. The list should display the name, ID and the address of the receiver
+
+* **User story #5.5:** 
+> 1. As a mailman, I want to be able to check messages that I received from the receivers so I know when they confirm a pickup.
+* **Acceptance criteria:**
+> 1. The list should display the title of the message
+> 1. The list should have pickup button when the title of the message received is available
+
 ***
 
 ##  Epic feature 6: DeliRover App (Receiver version)
 
-***
-
-##  Epic feature 6: DeliRover App (Receiver version)
+* **User story #8.1:** 
+> 1. As a receiver, I want to be able to check the messages I rec
+* **Acceptance criteria:**
+> 1. hhhhhhhhhhhhhhhhhhhhh.
+> 1. 
 
 
 
