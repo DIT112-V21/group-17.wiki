@@ -53,6 +53,11 @@ As a mailman, I want to connect the app to the car in order to monitor it.
 Acceptance criteria:
 The app should be linked to the car using MQTT online broker connection
 
+User story #3.2: Mqtt sustainability(out of scope not secure)
+As a mailman, I don’t want to reconnect the smart car when I switch windows so I don't loose control of the car.
+Acceptance criteria:
+The mqtt connection should persist when browsing from a screen to another.
+The connection should be broken only when the mailman decides to disconnect by pressin the button disconnect.
 
 
 
