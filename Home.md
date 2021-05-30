@@ -43,10 +43,10 @@ Here 👇 are the links to the Different features and milestones tackled. Also, 
 
 
 ## Credit to:
-* The course Coordinator
-> * Dimitris Platis: 
-> * Truong Ho-Quang:
-* The course Teaching Assistants(TAs):
-> * Ruthger Dijt
-> * Krasen Anatoliev Parvanov
+* **The course coordinators**
+> * _Dimitris Platis_
+> * _Truong Ho-Quang_
+* **The course Teaching Assistants(TAs)**
+> * _Ruthger Dijt_
+> * _Krasen Anatoliev Parvanov_
 
