@@ -42,6 +42,11 @@ Here 👇 are the links to the Different features and milestones tackled. Also, 
 > * [Zizhuang Cui](https://github.com/guscuizi)
 
 
-
-
+## Credit to:
+* The course Coordinator
+> * Dimitris Platis: 
+> * Truong Ho-Quang:
+* The course Teaching Assistants(TAs):
+> * Ruthger Dijt
+> * Krasen Anatoliev Parvanov
 
