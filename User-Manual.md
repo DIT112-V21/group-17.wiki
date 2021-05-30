@@ -24,7 +24,7 @@ This is a prapare page , you just need to press on **"GET STARTED!"**
 * "**MANUAl CONTROLLER**" 
 Allow the mailman to control the car to move in different direction backward,forward,left, and right. The mailman can stop the car when it reaches the destination,he can see the  movement of the car through the camera.
 
-![SMCE](https://user-images.githubusercontent.com/81171274/120052056-acc65700-c023-11eb-97bc-98887152e59c.png) ![5](https://user-images.githubusercontent.com/81171274/120056243-2fa6dc00-c03b-11eb-8d8c-27fb723e7e72.jpg)
+![SMCE](https://user-images.githubusercontent.com/81171274/120052056-acc65700-c023-11eb-97bc-98887152e59c.png)  ![5](https://user-images.githubusercontent.com/81171274/120056243-2fa6dc00-c03b-11eb-8d8c-27fb723e7e72.jpg)
 
 * The mailman can go back to " **MAILMAN HOME** " by press on **HOME**
 
