@@ -20,3 +20,4 @@
 > * [Milestone11: Final Group Report](https://github.com/DIT112-V21/group-17/wiki/Milestone11:Final-Group-Report)
 > * [User Manual](https://github.com/DIT112-V21/group-17/wiki/User-Manual)
 > * [User stories backlog](https://github.com/DIT112-V21/group-17/wiki/User-stories-backlog)
+> * [Use case diagram](https://github.com/DIT112-V21/group-17/wiki/Smart-DeliRover-use-case-Diagram)
