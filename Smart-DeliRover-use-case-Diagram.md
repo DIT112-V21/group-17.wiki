@@ -4,7 +4,7 @@
 ## Smart DeliRover use case diagram
 
 <p align="center">
-  <img width="850" height="650" src="https://user-images.githubusercontent.com/17044104/120103178-b13b5e80-c14e-11eb-8a8e-25921daea789.png">
+  <img width="850" height="650" src="https://user-images.githubusercontent.com/17044104/120103631-ddf07580-c150-11eb-8efc-dd7f2fcbfa40.png">
 </p>
 
 ## Actors:
@@ -16,11 +16,11 @@ The system has three actors that are:
 ## Use cases
 * ### Mailman use cases:
   * Login: The mailman logs in
-  * Logout: In order to logout, the mailman should be logged in to the app
-  * View the list of receivers
-  * Notify receivers to expect a delivery
-  * Check pick-up messages
-  * Control the DeliRover car
+  * Logout: In order to logout, the mailman should be logged in
+  * View the list of receivers: In order to view the list of receivers, the mailman should be logged in
+  * Notify receivers to expect a delivery: In order to Notify receivers to expect a delivery,the mailman should be logged in
+  * Check pick-up messages: In order to logout,the mailman should be logged in
+  * Control the DeliRover car: In order to logout,the mailman should be logged in
 * ### Receiver use cases
   * Check messages
   * Confirm availability
