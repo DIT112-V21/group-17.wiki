@@ -32,6 +32,10 @@ Here 👇 are the links to the Different features and milestones tackled. Also, 
 > * [User stories backlog](https://github.com/DIT112-V21/group-17/wiki/User-stories-backlog)
 > * [User case diagram](https://github.com/DIT112-V21/group-17/wiki/Smart-DeliRover-use-case-Diagram)
 
+## Demo of the project:
+
+> * [Watch me 📺](https://www.youtube.com/watch?v=P7D3GLjJ5lI)(_a youtube video link!_)
+
 
 ## Contributers
 > * [Leila Bencheikh](https://github.com/Leililou)
