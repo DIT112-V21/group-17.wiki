@@ -16,7 +16,7 @@
 > * [Milestone 9: Documentation](https://github.com/DIT112-V21/group-17/wiki/Milestone-9:-Documentation)
 > * [Milestone 10: App Enhancement](https://github.com/DIT112-V21/group-17/wiki/Milestone-10:-App-Enhancement)
 > * [Milestone11: Final Group Report](https://github.com/DIT112-V21/group-17/wiki/Milestone11:Final-Group-Report)
-## Relevent documents
+## Relevant documents
 > * [User stories backlog](https://github.com/DIT112-V21/group-17/wiki/User-stories-backlog)
 > * [Use case diagram](https://github.com/DIT112-V21/group-17/wiki/Smart-DeliRover-use-case-Diagram)
 > * [User Manual](https://github.com/DIT112-V21/group-17/wiki/User-Manual)
